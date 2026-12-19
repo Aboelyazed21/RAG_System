@@ -1,0 +1,119 @@
+Course code,Course title,Prerequisite code,Prerequisite title,Course description (p.),Requirement table (p.),Study plan (p.),Status
+AIN3101,Fundamentals of Computer Vision,CSB2104,Fundamentals of Artificial Intelligence,p.24,"p.24, p.25, p.26, p.27","p.30, p.32, p.34, p.36",Description and requirement table agree; study plan agrees
+AIN3102,Machine Learning (1),CSB2104,Fundamentals of Artificial Intelligence,p.24,"p.24, p.25, p.26, p.27","p.30, p.32, p.34, p.36",Description and requirement table agree; study plan agrees
+AIN3103,Nanotechnology and Artificial Intelligence,CSB2104,Fundamentals of Artificial Intelligence,p.26,p.26,p.34,Description and requirement table agree; study plan agrees
+AIN3104,Fundamentals of Robotics,CSB2104,Fundamentals of Artificial Intelligence,p.24,"p.24, p.25, p.26, p.27","p.30, p.32, p.34",Description and requirement table agree; study plan agrees
+AIN3105,Robot Construction Lab (1),CSB2104,Fundamentals of Artificial Intelligence,p.26,p.26,p.34,Description and requirement table agree; study plan agrees
+AIN3201,Computer Vision and Pattern Recognition,AIN3102,Machine Learning (1),p.26,p.26,p.34,Description and requirement table agree; study plan agrees
+AIN3202,Neural Networks,CSB2104,Fundamentals of Artificial Intelligence,p.24,"p.24, p.25, p.26, p.27","p.30, p.32, p.34, p.36",Description and requirement table agree; study plan agrees
+AIN3203,Fundamentals of Deep Learning for Computer Vision,AIN3102,Machine Learning (1),p.26,p.26,p.34,Description and requirement table agree; study plan agrees
+AIN3205,Robot Construction Lab (2),AIN3104,Fundamentals of Robotics,p.26,p.26,,Description and requirement table agree
+AIN3205,Robot Construction Lab (2),AIN3105,Robot Construction Lab (1),p.26,p.26,p.34,Description and requirement table agree; study plan agrees
+AIN3206,Field Training,(non-course rule),Passing at least 68 credit hours,"p.26, p.57",,,"Rule, not a course edge: keep it as a property of the course node, not as a graph edge"
+AIN4101,Machine Learning (2),AIN3202,Neural Networks,p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+AIN4102,Fundamental of Cognitive Interaction with Robots,AIN3102,Machine Learning (1),p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+AIN4102,Fundamental of Cognitive Interaction with Robots,AIN3104,Fundamentals of Robotics,p.26,,,Course description only; the requirement table gives AIN3102
+AIN4103,Deep Learning for Self-Driving Cars,AIN3201,Computer Vision and Pattern Recognition,p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+AIN4105,Graduation Project (1),CSB2104,Fundamentals of Artificial Intelligence,p.26,p.26,,Description and requirement table agree
+AIN4201,Human Computer Interaction,CSB2201,Data Structures and Algorithms,p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+AIN4202,Fundamentals of Artificial Intelligence in Smart Cities,AIN3102,Machine Learning (1),p.26,"p.26, p.27","p.35, p.37",Description and requirement table agree; study plan agrees
+AIN4203,Quantum Computing,AIN3102,Machine Learning (1),p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+AIN4204,Selected Topics in Artificial Intelligence,CSB2104,Fundamentals of Artificial Intelligence,p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+AIN4205,Graduation Project (2),AIN4105,Graduation Project (1),p.26,p.26,p.35,Description and requirement table agree; study plan agrees
+CSB1101,Fundamentals of Computers,CSB1202,Logic Design,,,p.28,study plan only
+CSB1201,Structured Programming,CSB1101,Fundamentals of Computers,p.23,p.23,p.28,Description and requirement table agree; study plan agrees
+CSB1202,Logic Design,CSB1101,Fundamentals of Computers,p.23,p.23,p.28,Description and requirement table agree; study plan agrees
+CSB2101,Object Oriented Programming,CSB1201,Structured Programming,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2102,Computer Architecture,CSB1101,Fundamentals of Computers,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2103,Fundamentals of Computer Networks,GNR1110,,p.23,,,Course description only; the requirement table gives GNR1202; no course with this code in the document - probable typo
+CSB2103,Fundamentals of Computer Networks,GNR1202,Electronics (1),,p.23,p.29,Requirement table only; the course description gives GNR1110; study plan agrees
+CSB2104,Fundamentals of Artificial Intelligence,CSB1101,Fundamentals of Computers,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2105,Fundamentals of Software Engineering,CSB1101,Fundamentals of Computers,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2201,Data Structures and Algorithms,CSB1201,Structured Programming,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2202,Operating Systems,CSB1101,Fundamentals of Computers,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2203,Web Programming,CSB1201,Structured Programming,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2204,Database Systems,CSB1101,Fundamentals of Computers,p.23,p.23,,Description and requirement table agree
+CSB2204,Database Systems,CSB2107,,,,p.29,study plan only; no course with this code in the document - probable typo
+CSB2205,Fundamentals of Data Science,CSB1201,Structured Programming,p.23,p.23,,Description and requirement table agree
+CSB2206,File Organization,CSB2101,Object Oriented Programming,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSB2207,Computer Graphics,CSB1101,Fundamentals of Computers,p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+CSC3101,Graph Theory,MTH1201,Discrete Mathematics,p.24,"p.24, p.25, p.26","p.30, p.32, p.34",Description and requirement table agree; study plan agrees
+CSC3102,Software Security,CSB2105,Fundamentals of Software Engineering,p.24,"p.24, p.25, p.26, p.27","p.30, p.32, p.34, p.36",Description and requirement table agree; study plan agrees
+CSC3103,Software Testing,CSB2105,Fundamentals of Software Engineering,p.24,"p.24, p.26","p.30, p.34",Description and requirement table agree; study plan agrees
+CSC3103,Software Testing,CSC2105,,,,"p.30, p.34",study plan only; no course with this code in the document - probable typo
+CSC3104,Systems Analysis and Design,CSB2204,Database Systems,p.24,p.24,p.30,Description and requirement table agree; study plan agrees
+CSC3105,Internet Application Programming Lab,CSB2203,Web Programming,,p.24,p.30,Requirement table only; the course description gives no prerequisite; study plan agrees
+CSC3201,Multimedia System,CSB2105,Fundamentals of Software Engineering,p.24,"p.24, p.25, p.26","p.30, p.32, p.34",Description and requirement table agree; study plan agrees
+CSC3202,Bioinformatics,CSB1101,Fundamentals of Computers,p.24,"p.24, p.25, p.27","p.30, p.36",Description and requirement table agree; study plan agrees
+CSC3205,Software testing Tools Lab,CSC3103,Software Testing,,p.24,p.30,Requirement table only; the course description gives no prerequisite; study plan agrees
+CSC3206,Field Training,(non-course rule),Passing at least 68 credit hours,"p.24, p.49",,,"Rule, not a course edge: keep it as a property of the course node, not as a graph edge"
+CSC4101,Image Processing,CSC3201,Multimedia System,p.24,"p.24, p.25",,Description and requirement table agree
+CSC4101,Image Processing,CSC4201,distributed and Object Databases,,,"p.31, p.33",study plan only
+CSC4101,Image Processing,INF4201,Mobile Application Development,,,"p.31, p.33",study plan only
+CSC4103,Intelligent Systems,CSB2104,Fundamentals of Artificial Intelligence,p.24,p.24,,Description and requirement table agree
+CSC4103,Intelligent Systems,CSC4203,Parallel Processing,,,p.31,study plan only
+CSC4104,Numerical Methods,CSC4205,Operations Research,,,"p.31, p.33, p.35, p.37",study plan only
+CSC4104,Numerical Methods,MTH1201,Discrete Mathematics,p.23,p.23,"p.31, p.33, p.35, p.37",Description and requirement table agree; study plan agrees
+CSC4105,Graduation Project (1),CSB2105,Fundamentals of Software Engineering,p.24,p.24,,Description and requirement table agree
+CSC4105,Graduation Project (1),CSC4206,Graduation Project (2),,,p.31,study plan only
+CSC4201,distributed and Object Databases,CSB2204,Database Systems,p.24,p.24,p.31,Description and requirement table agree; study plan agrees
+CSC4202,Virtual Reality,CSC3201,Multimedia System,p.24,"p.24, p.25","p.31, p.33",Description and requirement table agree; study plan agrees
+CSC4203,Parallel Processing,CSB2101,Object Oriented Programming,,p.24,"p.31, p.36",Requirement table only; the course description gives CSC2101; study plan agrees
+CSC4203,Parallel Processing,CSC2101,,p.24,,,Course description only; the requirement table gives CSB2101; no course with this code in the document - probable typo
+CSC4204,Selected Topics in Computer Science,CSB2105,Fundamentals of Software Engineering,p.24,p.24,p.31,Description and requirement table agree; study plan agrees
+CSC4205,Operations Research,MTH1201,Discrete Mathematics,p.23,p.23,"p.31, p.33, p.35, p.37",Description and requirement table agree; study plan agrees
+CSC4206,Graduation Project (2),CSC4105,Graduation Project (1),p.24,p.24,p.31,Description and requirement table agree; study plan agrees
+DSC3101,Information Retrieval and Web Search,CSB2205,Fundamentals of Data Science,p.27,p.27,p.36,Description and requirement table agree; study plan agrees
+DSC3102,Data Engineering,MTH1108,,p.27,p.27,p.36,Description and requirement table agree; study plan agrees; no course with this code in the document - probable typo
+DSC3105,Data Analysis Lab (1),CSB2205,Fundamentals of Data Science,p.27,p.27,p.36,Description and requirement table agree; study plan agrees
+DSC3201,Big Data Analysis,CSB2205,Fundamentals of Data Science,p.24,"p.24, p.25, p.26, p.27","p.30, p.32, p.34, p.36",Description and requirement table agree; study plan agrees
+DSC3202,Advanced Programming for Data Science,CSB2101,Object Oriented Programming,p.26,"p.26, p.27","p.34, p.36",Description and requirement table agree; study plan agrees
+DSC3205,Data Analysis Lab (2),DSC3103,,,p.27,,Requirement table only; the course description gives DSC3105; no course with this code in the document - probable typo
+DSC3205,Data Analysis Lab (2),DSC3105,Data Analysis Lab (1),p.27,,p.36,Course description only; the requirement table gives DSC3103; study plan agrees
+DSC3206,Field Training,(non-course rule),Passing at least 68 credit hours,"p.27, p.60",,,"Rule, not a course edge: keep it as a property of the course node, not as a graph edge"
+DSC4101,Data Mining Techniques,DSC3201,Big Data Analysis,p.27,p.27,p.37,Description and requirement table agree; study plan agrees
+DSC4102,Simulation and Modeling,MTH1102,Probability and Statistics,p.27,p.27,p.37,Description and requirement table agree; study plan agrees
+DSC4103,Block Chain Technologies,DSC3101,Information Retrieval and Web Search,p.27,p.27,p.37,Description and requirement table agree; study plan agrees
+DSC4104,Selected Topics in Data Science,CSB2205,Fundamentals of Data Science,p.59,,,Course description only; the requirement table gives no prerequisite
+DSC4105,Graduation Project (1),CSB2205,Fundamentals of Data Science,p.27,,,Course description only; the requirement table gives no prerequisite
+DSC4105,Graduation Project (1),DSC4105,Graduation Project (1),,,p.37,study plan only
+DSC4201,Advanced Deep Learning,CSB2205,Fundamentals of Data Science,p.27,p.27,p.37,Description and requirement table agree; study plan agrees
+DSC4202,Spatial Data Mining,DSC3101,Information Retrieval and Web Search,p.27,p.27,p.37,Description and requirement table agree; study plan agrees
+DSC4205,Graduation Project (2),DSC4105,Graduation Project (1),p.27,,p.37,Course description only; the requirement table gives DSC4120; study plan agrees
+DSC4205,Graduation Project (2),DSC4120,,,p.27,,Requirement table only; the course description gives DSC4105; no course with this code in the document - probable typo
+GNR1101,English Language,GNR1201,Physics,,,p.28,study plan only
+GNR1201,Physics,GNR1201,Physics,,,p.28,study plan only
+GNR1202,Electronics (1),GNR1202,Electronics (1),,,p.28,study plan only
+GNR2101,Fundamentals of Management,GNR2101,Fundamentals of Management,,,p.29,study plan only
+GNR2102,Communication Skills,GNR2102,Communication Skills,,,p.29,study plan only
+GNR2103,Project Management,GNR2103,Project Management,,,p.29,study plan only
+GNR2201,Electronic (2),GNR1202,Electronics (1),p.23,p.23,p.29,Description and requirement table agree; study plan agrees
+INF3101,Visual Programming,CSB2101,Object Oriented Programming,p.25,p.25,"p.32, p.36",Description and requirement table agree; study plan agrees
+INF3102,Network Programming,CSB2103,Fundamentals of Computer Networks,p.25,p.25,p.32,Description and requirement table agree; study plan agrees
+INF3105,Networking Fundamentals Lab,CSB2103,Fundamentals of Computer Networks,p.25,p.25,p.32,Description and requirement table agree; study plan agrees
+INF3201,Cloud Computing,CSB2101,Object Oriented Programming,,"p.24, p.25, p.26, p.27","p.30, p.32, p.34, p.36",Requirement table only; the course description gives CSC2113; study plan agrees
+INF3201,Cloud Computing,CSC2113,,p.24,,"p.30, p.32, p.34, p.36",Course description only; the requirement table gives CSB2101; study plan agrees; no course with this code in the document - probable typo
+INF3202,Embedded Systems,CSB2102,Computer Architecture,p.24,"p.24, p.25, p.27","p.32, p.36",Description and requirement table agree; study plan agrees
+INF3203,Real Time Systems,CSB2102,Computer Architecture,p.24,"p.24, p.25, p.27",p.36,Description and requirement table agree; study plan agrees
+INF3205,Network Routing and Switching Lab,INF3105,Networking Fundamentals Lab,p.25,p.25,p.32,Description and requirement table agree; study plan agrees
+INF3206,Field Training,(non-course rule),Passing at least 68 credit hours,"p.25, p.52",,,"Rule, not a course edge: keep it as a property of the course node, not as a graph edge"
+INF4101,Wireless and Mobile Networks,INF2102,,,p.25,,Requirement table only; the course description gives INF3102; no course with this code in the document - probable typo
+INF4101,Wireless and Mobile Networks,INF3102,Network Programming,p.25,,,Course description only; the requirement table gives INF2102
+INF4101,Wireless and Mobile Networks,INF4202,Multimedia Processing,,,p.33,study plan only
+INF4102,Internet of Things,CSB2103,Fundamentals of Computer Networks,p.24,"p.24, p.25, p.26, p.27","p.31, p.33, p.35, p.37",Description and requirement table agree; study plan agrees
+INF4102,Internet of Things,CSC2106,,,"p.24, p.25, p.26, p.27",,Requirement table only; the course description gives CSB2103; no course with this code in the document - probable typo
+INF4102,Internet of Things,CSC4204,Selected Topics in Computer Science,,,"p.31, p.33, p.35, p.37",study plan only
+INF4102,Internet of Things,INF4204,Selected Topics in Information Technology,,,"p.31, p.33, p.35, p.37",study plan only
+INF4103,Computer Animation,CSC3201,Multimedia System,p.24,"p.24, p.25",,Description and requirement table agree
+INF4103,Computer Animation,CSC4202,Virtual Reality,,,"p.31, p.33",study plan only
+INF4105,Graduation Project (1),CSB2105,Fundamentals of Software Engineering,p.25,p.25,,Description and requirement table agree
+INF4105,Graduation Project (1),INF4205,Graduation Project (2),,,p.33,study plan only
+INF4201,Mobile Application Development,CSC3201,Multimedia System,p.25,p.25,p.33,Description and requirement table agree; study plan agrees
+INF4202,Multimedia Processing,CSC3201,Multimedia System,p.25,p.25,p.33,Description and requirement table agree; study plan agrees
+INF4204,Selected Topics in Information Technology,CSB1101,Fundamentals of Computers,p.25,p.25,,Description and requirement table agree
+INF4204,Selected Topics in Information Technology,CSB2105,Fundamentals of Software Engineering,,,p.33,study plan only
+INF4205,Graduation Project (2),INF4105,Graduation Project (1),p.25,p.25,p.33,Description and requirement table agree; study plan agrees
+MTH1101,Pure Mathematics,MTH1210,,,,p.28,study plan only
+MTH1102,Probability and Statistics,CSB1201,Structured Programming,,,p.28,study plan only
+MTH1201,Discrete Mathematics,MTH1101,Pure Mathematics,p.22,p.22,,Description and requirement table agree
+UNI1101,Contemporary Issues,UNI1202,Scientific Thinking and Report Writing,,,p.28,study plan only

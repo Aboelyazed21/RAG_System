@@ -1,0 +1,5 @@
+# The web layer only. The package itself needs nothing beyond the standard library
+# and openpyxl for the spreadsheet import.
+fastapi>=0.110
+uvicorn>=0.27
+pymupdf>=1.23

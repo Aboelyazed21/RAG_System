@@ -1,0 +1,23 @@
+{
+ "system": 1.0,
+ "baseline": 0.2,
+ "by_kind": {
+  "normal": {
+   "system": 1.0,
+   "baseline": 0.5,
+   "n": 4
+  },
+  "edge": {
+   "system": 1.0,
+   "baseline": 0.0,
+   "n": 3
+  },
+  "failure": {
+   "system": 1.0,
+   "baseline": 0.0,
+   "n": 3
+  }
+ },
+ "system_cited": 0.9,
+ "baseline_cited": 1.0
+}

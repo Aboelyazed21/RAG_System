@@ -1,0 +1,122 @@
+{
+ "_comment": "The model registry. One entry per model per role; a role is tried top to bottom, and when every entry of a role has failed the engine's own text answers. Adding a model is an edit here plus its key in .env - never a code change. See .env.example.",
+ "version": 1,
+ "roles": {
+  "analysis": [
+   {
+    "name": "gemini-pro",
+    "provider": "gemini",
+    "model": "gemini-3.5-pro",
+    "api_key_env": "GEMINI_API_KEY",
+    "priority": 1,
+    "max_tokens": 900,
+    "timeout": 30,
+    "note": "the reasoning role: which finding leads, and the first action"
+   },
+   {
+    "name": "gemini-flash",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "priority": 2,
+    "max_tokens": 700,
+    "timeout": 25,
+    "note": "the analysis fallback when the pro model is rate-limited or down"
+   },
+   {
+    "name": "openrouter-analysis",
+    "provider": "openai",
+    "model": "z-ai/glm-5.3:free",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "priority": 3,
+    "max_tokens": 900,
+    "timeout": 40,
+    "note": "free tier, 50 requests a day: a fallback, not a primary - override the model id here if you have a paid one"
+   }
+  ],
+  "explain": [
+   {
+    "name": "gemini-flash-lite",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "api_key_env": "GEMINI_API_KEY",
+    "priority": 1,
+    "max_tokens": 700,
+    "timeout": 20,
+    "note": "the writing role: fast, and every number in the prose is checked anyway"
+   },
+   {
+    "name": "gemini-flash",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "priority": 2,
+    "max_tokens": 700,
+    "timeout": 25,
+    "note": "the explain fallback"
+   },
+   {
+    "name": "openrouter-explain",
+    "provider": "openai",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "priority": 3,
+    "max_tokens": 700,
+    "timeout": 40,
+    "note": "free tier, 50 requests a day: a fallback, not a primary - override the model id here if you have a paid one"
+   }
+  ],
+  "critic": [
+   {
+    "name": "gemini-flash-lite",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "api_key_env": "GEMINI_API_KEY",
+    "priority": 1,
+    "max_tokens": 500,
+    "timeout": 15,
+    "temperature": 0.0,
+    "note": "the cheap background review, only on long or blocked answers"
+   },
+   {
+    "name": "openrouter-critic",
+    "provider": "openai",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "priority": 2,
+    "max_tokens": 500,
+    "timeout": 30,
+    "temperature": 0.0,
+    "note": "free tier, 50 requests a day: a fallback, not a primary - override the model id here if you have a paid one"
+   }
+  ]
+ },
+ "_openai_compatible_examples": [
+  {
+   "name": "local-llama",
+   "role": "explain",
+   "provider": "openai",
+   "model": "llama-3.1-8b-instruct",
+   "base_url": "http://127.0.0.1:11434/v1",
+   "api_key_env": "OLLAMA_API_KEY",
+   "priority": 3,
+   "enabled": false,
+   "note": "any OpenAI-compatible endpoint: Ollama, vLLM, Groq, OpenRouter. Put it under roles.explain to use it."
+  },
+  {
+   "name": "gpt-cheap",
+   "role": "critic",
+   "provider": "openai",
+   "model": "gpt-4o-mini",
+   "base_url": "https://api.openai.com/v1",
+   "api_key_env": "OPENAI_API_KEY",
+   "priority": 2,
+   "enabled": false,
+   "note": "a second provider for the review pass, if you would rather not spend Gemini quota on it."
+  }
+ ],
+ "_openrouter_comment": "OpenRouter is an extra provider: OpenAI-compatible chat completions at https://openrouter.ai/api/v1, key read from OPENROUTER_API_KEY (environment or .env). With no key the entries below are simply not offered and the app behaves exactly as before. The free tier is capped at 50 requests per day per account, so keep the free models as fallbacks rather than primaries, and override any of these model ids here."
+}

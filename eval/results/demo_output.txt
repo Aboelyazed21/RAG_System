@@ -1,0 +1,120 @@
+
+1. WHAT LOADED
+--------------
+   courses: 104   prerequisite edges: 82 (82 documented)
+   courses with no prerequisite: 24
+   prerequisite codes that name no course: 11 rows, 11 distinct codes
+   cycles in the graph: 0
+   longest chain: 5 courses (4 steps), 6 chains tie
+   CSB1101 -> CSB2104 -> AIN3102 -> AIN3201 -> AIN4103
+   chunks indexed: 177 (courses 104, articles 13, pages 60)
+
+2. A REAL CHAIN, FROM THE GRAPH ONLY
+------------------------------------
+AIN4102 Fundamental of Cognitive Interaction with Robots   [Level 4, Semester 1, 3 h]
+├── AIN3102 Machine Learning (1)   [Level 3, Semester 1, 3 h]  (documented, p.26)
+│   └── CSB2104 Fundamentals of Artificial Intelligence   [Level 2, Semester 1, 3 h]  (documented, p.24)
+│       └── CSB1101 Fundamentals of Computers   [Level 1, Semester 1, 3 h]  (documented, p.23)
+└── AIN3104 Fundamentals of Robotics   [Level 3, Semester 1, 3 h]  (documented, p.26)
+    └── CSB2104 Fundamentals of Artificial Intelligence   [Level 2, Semester 1, 3 h]  (documented, p.24)
+        └── CSB1101 Fundamentals of Computers   [Level 1, Semester 1, 3 h]  (documented, p.23)
+
+3. THE RULES, EACH WITH ITS WHY TRACE
+-------------------------------------
+
+   A student with CGPA 2.40 asks how many hours he can register
+   verdict: ANSWER
+   R2 Academic warning and probation -> PASS (Art 16(5), p.14)
+       because CGPA is 2.40   [stated in the question]
+       because the warning line is 2.00   [Art 16(5), p.14]
+       so: CGPA 2.40 is at or above 2.00: no warning, no probation.
+   R3 Maximum credit load -> PASS (Art 8(1), p.8)
+       because the student registered 18 credit hours   [student input]
+       because CGPA 2.00 to under 3.00 gives a cap of 18 credit hours   [Art 8(1), p.8]
+       derived load_cap = 18   (from R3, p.8)
+       so: 18 registered hours are within the cap of 18.
+   R4 Minimum credit load -> PASS (Art 8(1), p.8)
+       because 18 hours registered   [student input]
+       because the minimum is 9 credit hours   [Art 8(1), p.8]
+       so: 18 registered hours meet the minimum of 9.
+   -- R10 (checked, not needed for this question) unknown: Every condition I could check holds, but I was not told: credit hours passed, semesters completed, field training.
+   -- R13 (checked, not needed for this question) info: CGPA 2.40 falls in the band 2.00 to under 2.50, whose general classification is مقبول (Pass). It is at or above the 2.00 line, so there is no warning and the graduation CGPA condition is met.
+
+   A student with CGPA 1.80 tries to register 15 hours
+   verdict: BLOCKED
+   R2 Academic warning and probation -> WARN (Art 16(5), p.14)
+       because CGPA at the start of the semester is 1.80   [stated in the question]
+       because below 2.00 means a warning and probation at the minimum load (12 h)   [Art 16(5), p.14]
+       because a student under observation also has his load cut to the minimum   [Art 7(c), p.8]
+       derived probation = True   (from R2, p.14)
+       derived load_cap = 12   (from R2, p.14)
+       so: CGPA 1.80 is below 2.00: the student is warned, placed under academic probation, and may register only 12 credit hours.
+   R3 Maximum credit load -> FAIL (Art 8(1), p.8)
+       because the student registered 15 credit hours   [stated in the question]
+       because CGPA 1.00 to under 2.00 gives a cap of 15 credit hours   [Art 8(1), p.8]
+       because R2 already capped the load at 12 hours   [derived by R2, p.14]
+       derived load_cap = 12   (from R3, p.8)
+       so: 15 registered hours exceed the cap of 12 for this student.
+   R4 Minimum credit load -> PASS (Art 8(1), p.8)
+       because 15 hours registered   [stated in the question]
+       because the minimum is 9 credit hours   [Art 8(1), p.8]
+       so: 15 registered hours meet the minimum of 9.
+   R10 Graduation requirements -> FAIL (Art 17, p.16)
+       because CGPA 1.80 against the 2.00 minimum   [Art 17(1), p.16]
+       because all five graduation conditions must hold   [Art 17, p.16]
+       so: Not eligible to graduate yet: CGPA 1.80 against the 2.00 minimum.
+   R13 General classification from the CGPA -> INFO (Art 16(3), p.14)
+       because the CGPA at the start of the semester is 1.80   [stated in the question]
+       because ضعيف (Weak) covers 1.00 to under 2.00   [Art 16(3), p.14]
+       because below 2.00 means a warning and probation at the minimum load (12 h)   [Art 16(5), p.14]
+       because the graduation minimum CGPA is 2.00   [Art 17(1), p.16]
+       derived classification_ar = ضعيف   (from R13, p.14)
+       derived classification_en = Weak   (from R13, p.14)
+       derived classification_band = 1.00 to under 2.00   (from R13, p.14)
+       so: CGPA 1.80 falls in the band 1.00 to under 2.00, whose general classification is ضعيف (Weak). It is below the 2.00 line, so the student is warned, placed under probation with the load cut to 12 hours, and the graduation CGPA condition is not met.
+
+   A student tries to register AIN4102 having passed only CSB2104
+   verdict: BLOCKED
+   R6 Prerequisites must be passed first -> FAIL (Art 9(5), p.8)
+       because AIN3102 Machine Learning (1) is a direct prerequisite of AIN4102   [course graph, p.26]
+       because AIN3104 Fundamentals of Robotics is a direct prerequisite of AIN4102   [course graph, p.26]
+       because a course may not be taken before its prerequisites are passed   [Art 9(5), p.8]
+       so: AIN4102 cannot be registered: AIN3102, AIN3104 are not passed.
+
+   A student asks about field training with 70 passed hours
+   verdict: ANSWER
+   R1 Level by passed credit hours -> INFO (Art 12, p.10)
+       because the student passed 70 credit hours   [stated in the question]
+       because Freshman 0-<26, Sophomore 26-<62, Junior 62-<96, Senior 96-<136   [Art 12(1), p.10]
+       derived level = 3   (from R1, p.10)
+       derived level_name = Junior   (from R1, p.10)
+       so: 70 passed credit hours put the student in level 3 (Junior).
+   R7 Field training entry -> PASS (Art 13(3), p.10)
+       because 70 credit hours passed   [stated in the question]
+       because field training may start after 50 per cent of the degree, i.e. 68 hours   [Art 13(3), p.10]
+       derived field_training_eligible = True   (from R7, p.10)
+       so: 70 passed hours reach the 68 needed for field training.
+   -- R8 (checked, not needed for this question) fail: Not eligible for the graduation project yet: the student is in level 3 and the project is for level 4; 70 passed hours are below the 96 needed.
+   -- R10 (checked, not needed for this question) fail: Not eligible to graduate yet: 70 of 136 credit hours passed.
+
+   A student with 60 per cent attendance
+   verdict: BLOCKED
+   R9 Attendance to sit the final exam -> FAIL (Art 11(1), p.9)
+       because attendance is 60 per cent   [stated in the question]
+       because 75 per cent of teaching hours are required   [Art 11(1), p.9]
+       so: 60% attendance is below the 75% required; the student can be barred from the final exam and recorded F.
+
+4. RETRIEVAL WITH A CITATION
+----------------------------
+No rule applies to this question, so this is answered from the closest retrieved passage:
+Article 10: Changing registration and withdrawal. 1. With his adviser's approval a student may change his registration, by adding, dropping or replacing, until the end of the second week of the semester, without breaking the credit load in Article 8. 2. With his adviser's approval a student may withdraw from any course until the end of the tenth week from the start of study; the course is recorded with the grade W, provided he had not already exceeded the permitted absence.
+
+Arabic, p.9: المادة (10): تعدي
+   sources: p.9, Article 10 - Add, drop and withdrawal deadlines
+
+5. WHAT IT REFUSES TO ANSWER
+----------------------------
+   verdict: UNKNOWN
+   I do not know. Nothing in the regulation text I have, and no rule I can apply, answers this question. I will not guess: ask the programme coordinator or check the regulation directly.
+
+demo finished: every answer above came from the graph, the rule table or a cited page.

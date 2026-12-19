@@ -1,0 +1,15 @@
+# Render Blueprint — free web service, no payment method required.
+# Render injects PORT at runtime; the app reads it in web/server.py.
+services:
+  - type: web
+    name: aidm-advisor
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./web/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

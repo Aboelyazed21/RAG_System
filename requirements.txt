@@ -1,0 +1,8 @@
+# Core: reading the spreadsheet. Everything else is the standard library.
+openpyxl>=3.0
+# Interface
+streamlit>=1.30
+# Evaluation figure
+matplotlib>=3.5
+# Optional, never required: sentence-transformer embeddings instead of BM25.
+# sentence-transformers>=2.2

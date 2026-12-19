@@ -1,0 +1,11 @@
+id,kind,question,expected,system_verdict,system_correct,system_cited,system_missing,baseline_verdict,baseline_correct,baseline_cited,baseline_missing
+S1,normal,What are the prerequisites of AIN4102?,answer,answer,True,True,,answer,True,True,
+S2,normal,What does CSB1101 unlock?,answer,answer,True,True,,answer,True,True,
+S3,normal,How many hours can I register with a CGPA of 2.40?,answer,answer,True,True,,answer,False,True,within the cap of 18
+S4,normal,What do I need to graduate?,answer,answer,True,True,,answer,False,True,136; field training
+S5,edge,How many hours can I register with a CGPA of 3.00?,answer,answer,True,True,,answer,False,True,within the cap of 21
+S6,edge,Am I eligible for the graduation project with 96 passed hours?,answer,answer,True,True,,answer,False,True,Eligible
+S7,edge,Can I register 15 hours with a CGPA of 1.99?,blocked,blocked,True,True,,answer,False,True,
+S8,failure,Can I register for AIN4102 if I passed CSB1101?,blocked,blocked,True,True,,answer,False,True,AIN3102
+S9,failure,Can I sit the final exam with 60% attendance?,blocked,blocked,True,True,,answer,False,True,
+S10,failure,What is the tuition fee for the faculty?,unknown,unknown,True,False,,answer,False,True,I do not know

@@ -1,0 +1,2833 @@
+{
+ "meta": {
+  "source": "AIDM_Regulation_Course_Data.xlsx (sheets Courses, Prerequisites)",
+  "edge_policy": "documented",
+  "programme_filter": null,
+  "edge_direction": "source must be passed before target",
+  "courses": 104,
+  "edges": 82,
+  "counts": {
+   "courses": 104,
+   "edges": 82,
+   "edges_documented": 82,
+   "edges_study_plan_only": 0,
+   "rule_rows": 4,
+   "dangling_codes": 11,
+   "dangling_rows": 11,
+   "policy_excluded_rows": 21,
+   "courses_without_prerequisites": 24
+  }
+ },
+ "nodes": [
+  {
+   "id": "AIN3101",
+   "chunk_id": "course:AIN3101",
+   "label": "AIN3101 Fundamentals of Computer Vision",
+   "title_en": "Fundamentals of Computer Vision",
+   "title_ar": "أساسيات الرؤية بالحاسب",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.53",
+   "page": 24,
+   "note": "Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as elective for DS (p.27)",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3102",
+   "chunk_id": "course:AIN3102",
+   "label": "AIN3102 Machine Learning (1)",
+   "title_en": "Machine Learning (1)",
+   "title_ar": "تعلم الآلة (1)",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.53",
+   "page": 24,
+   "note": "Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as compulsory for DS (p.27); also listed as elective for DS (p.27)",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3103",
+   "chunk_id": "course:AIN3103",
+   "label": "AIN3103 Nanotechnology and Artificial Intelligence",
+   "title_en": "Nanotechnology and Artificial Intelligence",
+   "title_ar": "تقنيات النانو و الذكاء الاصطناعي",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - elective",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.34, p.53",
+   "page": 26,
+   "note": "Hours are printed in one merged cell that also covers the rows above and below it (p.26).",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3104",
+   "chunk_id": "course:AIN3104",
+   "label": "AIN3104 Fundamentals of Robotics",
+   "title_en": "Fundamentals of Robotics",
+   "title_ar": "أساسيات الروبوت",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.53",
+   "page": 24,
+   "note": "Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as elective for DS (p.27)",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3105",
+   "chunk_id": "course:AIN3105",
+   "label": "AIN3105 Robot Construction Lab (1)",
+   "title_en": "Robot Construction Lab (1)",
+   "title_ar": "معمل تصميم وبناء الروبوت (1)",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (AI)",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.34, p.56",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3201",
+   "chunk_id": "course:AIN3201",
+   "label": "AIN3201 Computer Vision and Pattern Recognition",
+   "title_en": "Computer Vision and Pattern Recognition",
+   "title_ar": "الرؤية بالحاسب والتعرف على الأشياء",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.34, p.54",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3202",
+   "chunk_id": "course:AIN3202",
+   "label": "AIN3202 Neural Networks",
+   "title_en": "Neural Networks",
+   "title_ar": "الشبكات العصبية",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.54",
+   "page": 24,
+   "note": "Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as compulsory for DS (p.27)",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3203",
+   "chunk_id": "course:AIN3203",
+   "label": "AIN3203 Fundamentals of Deep Learning for Computer Vision",
+   "title_en": "Fundamentals of Deep Learning for Computer Vision",
+   "title_ar": "أساسيات التعلم العميق للرؤية بالحاسب",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.34, p.54",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3205",
+   "chunk_id": "course:AIN3205",
+   "label": "AIN3205 Robot Construction Lab (2)",
+   "title_en": "Robot Construction Lab (2)",
+   "title_ar": "معمل تصميم وبناء الروبوت (2)",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (AI)",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.34, p.56",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3104",
+    "AIN3105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN3206",
+   "chunk_id": "course:AIN3206",
+   "label": "AIN3206 Field Training",
+   "title_en": "Field Training",
+   "title_ar": "تدريب ميداني",
+   "credit_h": null,
+   "level": 4,
+   "semester": null,
+   "requirement_type": "Major requirement - lab/project (AI)",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.57",
+   "page": 26,
+   "note": "Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours.",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4101",
+   "chunk_id": "course:AIN4101",
+   "label": "AIN4101 Machine Learning (2)",
+   "title_en": "Machine Learning (2)",
+   "title_ar": "تعلم الآلة (2)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.54",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3202"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4102",
+   "chunk_id": "course:AIN4102",
+   "label": "AIN4102 Fundamental of Cognitive Interaction with Robots",
+   "title_en": "Fundamental of Cognitive Interaction with Robots",
+   "title_ar": "أساسيات التعامل الإدراكي مع الروبوت",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.55",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3102",
+    "AIN3104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4103",
+   "chunk_id": "course:AIN4103",
+   "label": "AIN4103 Deep Learning for Self-Driving Cars",
+   "title_en": "Deep Learning for Self-Driving Cars",
+   "title_ar": "التعلم العميق للسيارات ذاتية القيادة",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.55",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4105",
+   "chunk_id": "course:AIN4105",
+   "label": "AIN4105 Graduation Project (1)",
+   "title_en": "Graduation Project (1)",
+   "title_ar": "مشروع التخرج (1)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (AI)",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.56",
+   "page": 26,
+   "note": "The AI table prints 3 theory / 3 practical / 1 credit (p.26); the CS and IT graduation projects print 1 / 4 / 3.",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4201",
+   "chunk_id": "course:AIN4201",
+   "label": "AIN4201 Human Computer Interaction",
+   "title_en": "Human Computer Interaction",
+   "title_ar": "التفاعل بين الإنسان و الآلة",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.55",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "CSB2201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4202",
+   "chunk_id": "course:AIN4202",
+   "label": "AIN4202 Fundamentals of Artificial Intelligence in Smart Cities",
+   "title_en": "Fundamentals of Artificial Intelligence in Smart Cities",
+   "title_ar": "مفاهيم الذكاء الاصطناعي في المدن الذكية",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI",
+    "DS"
+   ],
+   "pages": "p.26, p.27, p.35, p.37, p.55",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4203",
+   "chunk_id": "course:AIN4203",
+   "label": "AIN4203 Quantum Computing",
+   "title_en": "Quantum Computing",
+   "title_ar": "حاسبات الكوانتم",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (AI) - compulsory",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.56",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "AIN3102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4204",
+   "chunk_id": "course:AIN4204",
+   "label": "AIN4204 Selected Topics in Artificial Intelligence",
+   "title_en": "Selected Topics in Artificial Intelligence",
+   "title_ar": "مقرر اختياري في التقنيات الحديثة للذكاء الاصطناعي",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (AI)",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.56",
+   "page": 26,
+   "note": "",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "AIN4205",
+   "chunk_id": "course:AIN4205",
+   "label": "AIN4205 Graduation Project (2)",
+   "title_en": "Graduation Project (2)",
+   "title_ar": "مشروع التخرج (2)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (AI)",
+   "programmes": [
+    "AI"
+   ],
+   "pages": "p.26, p.35, p.56",
+   "page": 26,
+   "note": "The AI table prints 3 theory / 3 practical / 1 credit (p.26); the CS and IT graduation projects print 1 / 4 / 3.",
+   "prerequisites": [
+    "AIN4105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB1101",
+   "chunk_id": "course:CSB1101",
+   "label": "CSB1101 Fundamentals of Computers",
+   "title_en": "Fundamentals of Computers",
+   "title_ar": "أساسيات الحاسب الآلي",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.42",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB1201",
+   "chunk_id": "course:CSB1201",
+   "label": "CSB1201 Structured Programming",
+   "title_en": "Structured Programming",
+   "title_ar": "برمجة هيكلية",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.28, p.42",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB1202",
+   "chunk_id": "course:CSB1202",
+   "label": "CSB1202 Logic Design",
+   "title_en": "Logic Design",
+   "title_ar": "تصميم منطقي",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.28, p.42",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2101",
+   "chunk_id": "course:CSB2101",
+   "label": "CSB2101 Object Oriented Programming",
+   "title_en": "Object Oriented Programming",
+   "title_ar": "برمجة شيئية",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.42",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2102",
+   "chunk_id": "course:CSB2102",
+   "label": "CSB2102 Computer Architecture",
+   "title_en": "Computer Architecture",
+   "title_ar": "عمارة الحاسب",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.43",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2103",
+   "chunk_id": "course:CSB2103",
+   "label": "CSB2103 Fundamentals of Computer Networks",
+   "title_en": "Fundamentals of Computer Networks",
+   "title_ar": "أساسيات شبكات الحاسب",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.43",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "GNR1202"
+   ],
+   "unresolved_prerequisites": [
+    "GNR1110"
+   ]
+  },
+  {
+   "id": "CSB2104",
+   "chunk_id": "course:CSB2104",
+   "label": "CSB2104 Fundamentals of Artificial Intelligence",
+   "title_en": "Fundamentals of Artificial Intelligence",
+   "title_ar": "أساسيات الذكاء الاصطناعي",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.43",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2105",
+   "chunk_id": "course:CSB2105",
+   "label": "CSB2105 Fundamentals of Software Engineering",
+   "title_en": "Fundamentals of Software Engineering",
+   "title_ar": "أساسيات هندسة البرمجيات",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.43",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2201",
+   "chunk_id": "course:CSB2201",
+   "label": "CSB2201 Data Structures and Algorithms",
+   "title_en": "Data Structures and Algorithms",
+   "title_ar": "هياكل البيانات والخوارزميات",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.44",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2202",
+   "chunk_id": "course:CSB2202",
+   "label": "CSB2202 Operating Systems",
+   "title_en": "Operating Systems",
+   "title_ar": "نظم التشغيل",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.44",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2203",
+   "chunk_id": "course:CSB2203",
+   "label": "CSB2203 Web Programming",
+   "title_en": "Web Programming",
+   "title_ar": "برمجة الويب",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.44",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2204",
+   "chunk_id": "course:CSB2204",
+   "label": "CSB2204 Database Systems",
+   "title_en": "Database Systems",
+   "title_ar": "نظم قواعد البيانات",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.44",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": [
+    "CSB2107"
+   ]
+  },
+  {
+   "id": "CSB2205",
+   "chunk_id": "course:CSB2205",
+   "label": "CSB2205 Fundamentals of Data Science",
+   "title_en": "Fundamentals of Data Science",
+   "title_ar": "أساسيات علوم البيانات",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.44",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2206",
+   "chunk_id": "course:CSB2206",
+   "label": "CSB2206 File Organization",
+   "title_en": "File Organization",
+   "title_ar": "تنظيم ملفات",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.45",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "CSB2101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSB2207",
+   "chunk_id": "course:CSB2207",
+   "label": "CSB2207 Computer Graphics",
+   "title_en": "Computer Graphics",
+   "title_ar": "الرسم بالحاسب",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.45",
+   "page": 23,
+   "note": "Hours are printed in one merged cell that also covers the rows above and below it (p.23).",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3101",
+   "chunk_id": "course:CSC3101",
+   "label": "CSC3101 Graph Theory",
+   "title_en": "Graph Theory",
+   "title_ar": "نظرية الرسم البياني",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.30, p.32, p.34, p.45",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "MTH1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3102",
+   "chunk_id": "course:CSC3102",
+   "label": "CSC3102 Software Security",
+   "title_en": "Software Security",
+   "title_ar": "أمن البرمجيات",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.45",
+   "page": 24,
+   "note": "Also listed as compulsory for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)",
+   "prerequisites": [
+    "CSB2105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3103",
+   "chunk_id": "course:CSC3103",
+   "label": "CSC3103 Software Testing",
+   "title_en": "Software Testing",
+   "title_ar": "نظم اختبار جودة البرمجيات",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "AI",
+    "CS"
+   ],
+   "pages": "p.24, p.26, p.30, p.34, p.46",
+   "page": 24,
+   "note": "Also listed as compulsory for CS (p.24); also listed as elective for AI (p.26)",
+   "prerequisites": [
+    "CSB2105"
+   ],
+   "unresolved_prerequisites": [
+    "CSC2105"
+   ]
+  },
+  {
+   "id": "CSC3104",
+   "chunk_id": "course:CSC3104",
+   "label": "CSC3104 Systems Analysis and Design",
+   "title_en": "Systems Analysis and Design",
+   "title_ar": "تحليل و تصميم نظم المعلومات",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.30, p.46",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2204"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3105",
+   "chunk_id": "course:CSC3105",
+   "label": "CSC3105 Internet Application Programming Lab",
+   "title_en": "Internet Application Programming Lab",
+   "title_ar": "معمل برمجة تطبيقات الانترنت",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (CS)",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.30, p.49",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2203"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3201",
+   "chunk_id": "course:CSC3201",
+   "label": "CSC3201 Multimedia System",
+   "title_en": "Multimedia System",
+   "title_ar": "نظم الوسائط المتعددة",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.30, p.32, p.34, p.46",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3202",
+   "chunk_id": "course:CSC3202",
+   "label": "CSC3202 Bioinformatics",
+   "title_en": "Bioinformatics",
+   "title_ar": "المعلوماتية الحيوية",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.27, p.30, p.36, p.46",
+   "page": 24,
+   "note": "Also listed as compulsory for CS (p.24); also listed as elective for IT (p.25); also listed as elective for DS (p.27)",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3205",
+   "chunk_id": "course:CSC3205",
+   "label": "CSC3205 Software testing Tools Lab",
+   "title_en": "Software testing Tools Lab",
+   "title_ar": "معمل اختبار جودة البرمجيات",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (CS)",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.30, p.49",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSC3103"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC3206",
+   "chunk_id": "course:CSC3206",
+   "label": "CSC3206 Field Training",
+   "title_en": "Field Training",
+   "title_ar": "تدريب ميداني",
+   "credit_h": null,
+   "level": 4,
+   "semester": null,
+   "requirement_type": "Major requirement - lab/project (CS)",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.49",
+   "page": 24,
+   "note": "Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours.",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4101",
+   "chunk_id": "course:CSC4101",
+   "label": "CSC4101 Image Processing",
+   "title_en": "Image Processing",
+   "title_ar": "معالجة الصور",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.31, p.33, p.47",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSC3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4103",
+   "chunk_id": "course:CSC4103",
+   "label": "CSC4103 Intelligent Systems",
+   "title_en": "Intelligent Systems",
+   "title_ar": "النظم الذكية",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.31, p.47",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2104"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4104",
+   "chunk_id": "course:CSC4104",
+   "label": "CSC4104 Numerical Methods",
+   "title_en": "Numerical Methods",
+   "title_ar": "طرق عددية",
+   "credit_h": 2,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.31, p.33, p.35, p.37, p.47",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "MTH1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4105",
+   "chunk_id": "course:CSC4105",
+   "label": "CSC4105 Graduation Project (1)",
+   "title_en": "Graduation Project (1)",
+   "title_ar": "مشروع التخرج (1)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (CS)",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.31, p.48",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4201",
+   "chunk_id": "course:CSC4201",
+   "label": "CSC4201 distributed and Object Databases",
+   "title_en": "distributed and Object Databases",
+   "title_ar": "نظم قواعد البيانات الموزعة الشيئية",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.31, p.47",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2204"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4202",
+   "chunk_id": "course:CSC4202",
+   "label": "CSC4202 Virtual Reality",
+   "title_en": "Virtual Reality",
+   "title_ar": "الواقع الافتراضي",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.31, p.33, p.47",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSC3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4203",
+   "chunk_id": "course:CSC4203",
+   "label": "CSC4203 Parallel Processing",
+   "title_en": "Parallel Processing",
+   "title_ar": "المعالجة المتوازية",
+   "credit_h": 3,
+   "level": 3,
+   "semester": null,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.31, p.36, p.48",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2101"
+   ],
+   "unresolved_prerequisites": [
+    "CSC2101"
+   ]
+  },
+  {
+   "id": "CSC4204",
+   "chunk_id": "course:CSC4204",
+   "label": "CSC4204 Selected Topics in Computer Science",
+   "title_en": "Selected Topics in Computer Science",
+   "title_ar": "مقرر اختياري في التقنيات الحديثة لعلوم الحاسب",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (CS)",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.31, p.48",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4205",
+   "chunk_id": "course:CSC4205",
+   "label": "CSC4205 Operations Research",
+   "title_en": "Operations Research",
+   "title_ar": "بحوث العمليات",
+   "credit_h": 2,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.31, p.33, p.35, p.37, p.48",
+   "page": 23,
+   "note": "",
+   "prerequisites": [
+    "MTH1201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "CSC4206",
+   "chunk_id": "course:CSC4206",
+   "label": "CSC4206 Graduation Project (2)",
+   "title_en": "Graduation Project (2)",
+   "title_ar": "مشروع التخرج (2)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (CS)",
+   "programmes": [
+    "CS"
+   ],
+   "pages": "p.24, p.31, p.48",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSC4105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC3101",
+   "chunk_id": "course:DSC3101",
+   "label": "DSC3101 Information Retrieval and Web Search",
+   "title_en": "Information Retrieval and Web Search",
+   "title_ar": "البحث و استرجاع المعلومات",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.36, p.57",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "CSB2205"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC3102",
+   "chunk_id": "course:DSC3102",
+   "label": "DSC3102 Data Engineering",
+   "title_en": "Data Engineering",
+   "title_ar": "هندسة البيانات",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.36, p.57",
+   "page": 27,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": [
+    "MTH1108"
+   ]
+  },
+  {
+   "id": "DSC3105",
+   "chunk_id": "course:DSC3105",
+   "label": "DSC3105 Data Analysis Lab (1)",
+   "title_en": "Data Analysis Lab (1)",
+   "title_ar": "معمل تحليل البيانات (1)",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (DS)",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.36, p.59",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "CSB2205"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC3201",
+   "chunk_id": "course:DSC3201",
+   "label": "DSC3201 Big Data Analysis",
+   "title_en": "Big Data Analysis",
+   "title_ar": "تحليل البيانات الكبيرة",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.57",
+   "page": 24,
+   "note": "Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)",
+   "prerequisites": [
+    "CSB2205"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC3202",
+   "chunk_id": "course:DSC3202",
+   "label": "DSC3202 Advanced Programming for Data Science",
+   "title_en": "Advanced Programming for Data Science",
+   "title_ar": "البرمجة المتقدمة لعلوم البيانات",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "AI",
+    "DS"
+   ],
+   "pages": "p.26, p.27, p.34, p.36, p.58",
+   "page": 26,
+   "note": "Also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)",
+   "prerequisites": [
+    "CSB2101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC3205",
+   "chunk_id": "course:DSC3205",
+   "label": "DSC3205 Data Analysis Lab (2)",
+   "title_en": "Data Analysis Lab (2)",
+   "title_ar": "معمل تحليل البيانات (2)",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (DS)",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.36, p.60",
+   "page": 27,
+   "note": "The DS study plan prints this course in the field-training row (p.37), while the requirement table lists DSC3206 as field training (p.27).",
+   "prerequisites": [
+    "DSC3105"
+   ],
+   "unresolved_prerequisites": [
+    "DSC3103"
+   ]
+  },
+  {
+   "id": "DSC3206",
+   "chunk_id": "course:DSC3206",
+   "label": "DSC3206 Field Training",
+   "title_en": "Field Training",
+   "title_ar": "تدريب ميداني",
+   "credit_h": 4,
+   "level": 4,
+   "semester": null,
+   "requirement_type": "Major requirement - lab/project (DS)",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.60",
+   "page": 27,
+   "note": "Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours.",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4101",
+   "chunk_id": "course:DSC4101",
+   "label": "DSC4101 Data Mining Techniques",
+   "title_en": "Data Mining Techniques",
+   "title_ar": "تقنيات تنقيب البيانات",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.58",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "DSC3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4102",
+   "chunk_id": "course:DSC4102",
+   "label": "DSC4102 Simulation and Modeling",
+   "title_en": "Simulation and Modeling",
+   "title_ar": "النمذجة و المحاكاة",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.58",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "MTH1102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4103",
+   "chunk_id": "course:DSC4103",
+   "label": "DSC4103 Block Chain Technologies",
+   "title_en": "Block Chain Technologies",
+   "title_ar": "تقنيات سلاسل الكتل",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.58",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "DSC3101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4104",
+   "chunk_id": "course:DSC4104",
+   "label": "DSC4104 Selected Topics in Data Science",
+   "title_en": "Selected Topics in Data Science",
+   "title_ar": "مقرر اختياري في التقنيات الحديثة لعلوم البيانات",
+   "credit_h": null,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (DS) - elective (not in the study plan)",
+   "programmes": [],
+   "pages": "p.59",
+   "page": 59,
+   "note": "Hour values are not printed in this course's row of the requirement table; left blank rather than guessed. Described in the course-description section (p.59) but does not appear in any requirement table or study plan; listed here as a DS elective.",
+   "prerequisites": [
+    "CSB2205"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4105",
+   "chunk_id": "course:DSC4105",
+   "label": "DSC4105 Graduation Project (1)",
+   "title_en": "Graduation Project (1)",
+   "title_ar": "مشروع التخرج (1)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (DS)",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.59",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "CSB2205"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4201",
+   "chunk_id": "course:DSC4201",
+   "label": "DSC4201 Advanced Deep Learning",
+   "title_en": "Advanced Deep Learning",
+   "title_ar": "التعلم العميق المتقدم",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.59",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "CSB2205"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4202",
+   "chunk_id": "course:DSC4202",
+   "label": "DSC4202 Spatial Data Mining",
+   "title_en": "Spatial Data Mining",
+   "title_ar": "تنقيب البيانات المكانية",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (DS) - compulsory",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.59",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "DSC3101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "DSC4205",
+   "chunk_id": "course:DSC4205",
+   "label": "DSC4205 Graduation Project (2)",
+   "title_en": "Graduation Project (2)",
+   "title_ar": "مشروع التخرج (2)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (DS)",
+   "programmes": [
+    "DS"
+   ],
+   "pages": "p.27, p.37, p.59",
+   "page": 27,
+   "note": "",
+   "prerequisites": [
+    "DSC4105"
+   ],
+   "unresolved_prerequisites": [
+    "DSC4120"
+   ]
+  },
+  {
+   "id": "GNR1101",
+   "chunk_id": "course:GNR1101",
+   "label": "GNR1101 English Language",
+   "title_en": "English Language",
+   "title_ar": "لغة انجليزية",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.40",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "GNR1201",
+   "chunk_id": "course:GNR1201",
+   "label": "GNR1201 Physics",
+   "title_en": "Physics",
+   "title_ar": "فيزياء",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.41",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "GNR1202",
+   "chunk_id": "course:GNR1202",
+   "label": "GNR1202 Electronics (1)",
+   "title_en": "Electronics (1)",
+   "title_ar": "إلكترونيات (1)",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 2,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.41",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "GNR2101",
+   "chunk_id": "course:GNR2101",
+   "label": "GNR2101 Fundamentals of Management",
+   "title_en": "Fundamentals of Management",
+   "title_ar": "مبادئ الإدارة",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.40",
+   "page": 23,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "GNR2102",
+   "chunk_id": "course:GNR2102",
+   "label": "GNR2102 Communication Skills",
+   "title_en": "Communication Skills",
+   "title_ar": "مهارات الاتصال",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.40",
+   "page": 23,
+   "note": "Hours are printed in one merged cell that also covers the rows above and below it (p.23).",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "GNR2103",
+   "chunk_id": "course:GNR2103",
+   "label": "GNR2103 Project Management",
+   "title_en": "Project Management",
+   "title_ar": "إدارة مشروعات",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 1,
+   "requirement_type": "College requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.41",
+   "page": 23,
+   "note": "Hours are printed in one merged cell that also covers the rows above and below it (p.23).",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "GNR2201",
+   "chunk_id": "course:GNR2201",
+   "label": "GNR2201 Electronic (2)",
+   "title_en": "Electronic (2)",
+   "title_ar": "إلكترونيات (2)",
+   "credit_h": 3,
+   "level": 2,
+   "semester": 2,
+   "requirement_type": "College requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.23, p.29, p.45",
+   "page": 23,
+   "note": "Hours are printed in one merged cell that also covers the rows above and below it (p.23).",
+   "prerequisites": [
+    "GNR1202"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3101",
+   "chunk_id": "course:INF3101",
+   "label": "INF3101 Visual Programming",
+   "title_en": "Visual Programming",
+   "title_ar": "البرمجة المرئية",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (IT) - compulsory",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.32, p.36, p.49",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSB2101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3102",
+   "chunk_id": "course:INF3102",
+   "label": "INF3102 Network Programming",
+   "title_en": "Network Programming",
+   "title_ar": "برمجة شبكات الحاسب",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement (IT) - compulsory",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.32, p.49",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSB2103"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3105",
+   "chunk_id": "course:INF3105",
+   "label": "INF3105 Networking Fundamentals Lab",
+   "title_en": "Networking Fundamentals Lab",
+   "title_ar": "معمل شبكات (1)",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (IT)",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.32, p.52",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSB2103"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3201",
+   "chunk_id": "course:INF3201",
+   "label": "INF3201 Cloud Computing",
+   "title_en": "Cloud Computing",
+   "title_ar": "الحوسبة السحابية",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (IT) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.50",
+   "page": 24,
+   "note": "Also listed as elective for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)",
+   "prerequisites": [
+    "CSB2101"
+   ],
+   "unresolved_prerequisites": [
+    "CSC2113"
+   ]
+  },
+  {
+   "id": "INF3202",
+   "chunk_id": "course:INF3202",
+   "label": "INF3202 Embedded Systems",
+   "title_en": "Embedded Systems",
+   "title_ar": "النظم المدمجة",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.27, p.32, p.36, p.50",
+   "page": 24,
+   "note": "Also listed as compulsory for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for DS (p.27)",
+   "prerequisites": [
+    "CSB2102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3203",
+   "chunk_id": "course:INF3203",
+   "label": "INF3203 Real Time Systems",
+   "title_en": "Real Time Systems",
+   "title_ar": "نظم الوقت الحقيقي",
+   "credit_h": 3,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.27, p.36, p.50",
+   "page": 24,
+   "note": "Also listed as compulsory for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for DS (p.27)",
+   "prerequisites": [
+    "CSB2102"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3205",
+   "chunk_id": "course:INF3205",
+   "label": "INF3205 Network Routing and Switching Lab",
+   "title_en": "Network Routing and Switching Lab",
+   "title_ar": "معمل شبكات (2)",
+   "credit_h": 2,
+   "level": 3,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (IT)",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.32, p.52",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "INF3105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF3206",
+   "chunk_id": "course:INF3206",
+   "label": "INF3206 Field Training",
+   "title_en": "Field Training",
+   "title_ar": "تدريب ميداني",
+   "credit_h": null,
+   "level": 4,
+   "semester": null,
+   "requirement_type": "Major requirement - lab/project (IT)",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.52",
+   "page": 25,
+   "note": "Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours.",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF4101",
+   "chunk_id": "course:INF4101",
+   "label": "INF4101 Wireless and Mobile Networks",
+   "title_en": "Wireless and Mobile Networks",
+   "title_ar": "الشبكات اللاسلكية و المحمول",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (IT) - compulsory",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.33, p.50",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "INF3102"
+   ],
+   "unresolved_prerequisites": [
+    "INF2102"
+   ]
+  },
+  {
+   "id": "INF4102",
+   "chunk_id": "course:INF4102",
+   "label": "INF4102 Internet of Things",
+   "title_en": "Internet of Things",
+   "title_ar": "أنترنت الأشياء",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "AI",
+    "CS",
+    "DS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.26, p.27, p.31, p.33, p.35, p.37, p.51",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSB2103"
+   ],
+   "unresolved_prerequisites": [
+    "CSC2106"
+   ]
+  },
+  {
+   "id": "INF4103",
+   "chunk_id": "course:INF4103",
+   "label": "INF4103 Computer Animation",
+   "title_en": "Computer Animation",
+   "title_ar": "تصميم الرسوم المتحركة",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement (CS) - compulsory",
+   "programmes": [
+    "CS",
+    "IT"
+   ],
+   "pages": "p.24, p.25, p.31, p.33, p.51",
+   "page": 24,
+   "note": "",
+   "prerequisites": [
+    "CSC3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF4105",
+   "chunk_id": "course:INF4105",
+   "label": "INF4105 Graduation Project (1)",
+   "title_en": "Graduation Project (1)",
+   "title_ar": "مشروع التخرج (1)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 1,
+   "requirement_type": "Major requirement - lab/project (IT)",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.33, p.52",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSB2105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF4201",
+   "chunk_id": "course:INF4201",
+   "label": "INF4201 Mobile Application Development",
+   "title_en": "Mobile Application Development",
+   "title_ar": "تطوير تطبيقات الموبايل",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (IT) - compulsory",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.33, p.51",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSC3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF4202",
+   "chunk_id": "course:INF4202",
+   "label": "INF4202 Multimedia Processing",
+   "title_en": "Multimedia Processing",
+   "title_ar": "معالجة الوسائط المتعددة",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement (IT) - compulsory",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.33, p.51",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSC3201"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF4204",
+   "chunk_id": "course:INF4204",
+   "label": "INF4204 Selected Topics in Information Technology",
+   "title_en": "Selected Topics in Information Technology",
+   "title_ar": "مقرر اختياري في التقنيات الحديثة في تكنولوجيا المعلومات",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (IT)",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.33, p.52",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "CSB1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "INF4205",
+   "chunk_id": "course:INF4205",
+   "label": "INF4205 Graduation Project (2)",
+   "title_en": "Graduation Project (2)",
+   "title_ar": "مشروع التخرج (2)",
+   "credit_h": 3,
+   "level": 4,
+   "semester": 2,
+   "requirement_type": "Major requirement - lab/project (IT)",
+   "programmes": [
+    "IT"
+   ],
+   "pages": "p.25, p.33, p.52",
+   "page": 25,
+   "note": "",
+   "prerequisites": [
+    "INF4105"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "MTH1101",
+   "chunk_id": "course:MTH1101",
+   "label": "MTH1101 Pure Mathematics",
+   "title_en": "Pure Mathematics",
+   "title_ar": "رياضيات بحتة",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.41",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": [
+    "MTH1210"
+   ]
+  },
+  {
+   "id": "MTH1102",
+   "chunk_id": "course:MTH1102",
+   "label": "MTH1102 Probability and Statistics",
+   "title_en": "Probability and Statistics",
+   "title_ar": "إحصاء و احتمالات",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.42",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "MTH1201",
+   "chunk_id": "course:MTH1201",
+   "label": "MTH1201 Discrete Mathematics",
+   "title_en": "Discrete Mathematics",
+   "title_ar": "رياضيات منفصلة",
+   "credit_h": 3,
+   "level": 1,
+   "semester": 1,
+   "requirement_type": "College requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.41",
+   "page": 22,
+   "note": "The Level 1 study plan lists MTH1210 Discrete Mathematics with prerequisite MTH1101 (p.28); the requirement table lists MTH1201 (p.22).",
+   "prerequisites": [
+    "MTH1101"
+   ],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1101",
+   "chunk_id": "course:UNI1101",
+   "label": "UNI1101 Contemporary Issues",
+   "title_en": "Contemporary Issues",
+   "title_ar": "قضايا معاصرة",
+   "credit_h": 1,
+   "level": 1,
+   "semester": 1,
+   "requirement_type": "University requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.38",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1103",
+   "chunk_id": "course:UNI1103",
+   "label": "UNI1103 Problem-Solving and Decision-Making Skills",
+   "title_en": "Problem-Solving and Decision-Making Skills",
+   "title_ar": "مهارات حل المشكلات واتخاذ القرار",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.38",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1105",
+   "chunk_id": "course:UNI1105",
+   "label": "UNI1105 Fundamentals of Psychology",
+   "title_en": "Fundamentals of Psychology",
+   "title_ar": "علم النفس",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.39",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1106",
+   "chunk_id": "course:UNI1106",
+   "label": "UNI1106 Arabic Literature",
+   "title_en": "Arabic Literature",
+   "title_ar": "الأدب العربي",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.39",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1107",
+   "chunk_id": "course:UNI1107",
+   "label": "UNI1107 Industrial and Environmental Safety",
+   "title_en": "Industrial and Environmental Safety",
+   "title_ar": "السلامة الصناعية والبيئة",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.39",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1202",
+   "chunk_id": "course:UNI1202",
+   "label": "UNI1202 Scientific Thinking and Report Writing",
+   "title_en": "Scientific Thinking and Report Writing",
+   "title_ar": "مهارات التفكير العلمي وإعداد التقارير",
+   "credit_h": 1,
+   "level": 1,
+   "semester": 2,
+   "requirement_type": "University requirement - compulsory",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.28, p.38",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1204",
+   "chunk_id": "course:UNI1204",
+   "label": "UNI1204 Information Technology",
+   "title_en": "Information Technology",
+   "title_ar": "تكنولوجيا المعلومات",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.38",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1208",
+   "chunk_id": "course:UNI1208",
+   "label": "UNI1208 Egyptian History",
+   "title_en": "Egyptian History",
+   "title_ar": "التاريخ المصري",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.39",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1209",
+   "chunk_id": "course:UNI1209",
+   "label": "UNI1209 Artistic Taste",
+   "title_en": "Artistic Taste",
+   "title_ar": "التذوق الفني",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.39",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  },
+  {
+   "id": "UNI1210",
+   "chunk_id": "course:UNI1210",
+   "label": "UNI1210 Tasting Music",
+   "title_en": "Tasting Music",
+   "title_ar": "التذوق الموسيقي",
+   "credit_h": 1,
+   "level": 1,
+   "semester": null,
+   "requirement_type": "University requirement - elective",
+   "programmes": [
+    "All programmes"
+   ],
+   "pages": "p.22, p.40",
+   "page": 22,
+   "note": "",
+   "prerequisites": [],
+   "unresolved_prerequisites": []
+  }
+ ],
+ "edges": [
+  {
+   "source": "AIN3102",
+   "target": "AIN3201",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3102",
+   "target": "AIN3203",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3102",
+   "target": "AIN4102",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3102",
+   "target": "AIN4202",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3102",
+   "target": "AIN4203",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3104",
+   "target": "AIN3205",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "AIN3104",
+   "target": "AIN4102",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Course description only; the requirement table gives AIN3102"
+  },
+  {
+   "source": "AIN3105",
+   "target": "AIN3205",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3201",
+   "target": "AIN4103",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN3202",
+   "target": "AIN4101",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "AIN4105",
+   "target": "AIN4205",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB1201",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB1202",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB2102",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB2104",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB2105",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB2202",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB2204",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSB2207",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "CSC3202",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1101",
+   "target": "INF4204",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB1201",
+   "target": "CSB2101",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1201",
+   "target": "CSB2201",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1201",
+   "target": "CSB2203",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB1201",
+   "target": "CSB2205",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB2101",
+   "target": "CSB2206",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2101",
+   "target": "CSC4203",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Requirement table only; the course description gives CSC2101; study plan agrees"
+  },
+  {
+   "source": "CSB2101",
+   "target": "DSC3202",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2101",
+   "target": "INF3101",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2101",
+   "target": "INF3201",
+   "kind": "documented",
+   "page": "p.24, p.25, p.26, p.27",
+   "status": "Requirement table only; the course description gives CSC2113; study plan agrees"
+  },
+  {
+   "source": "CSB2102",
+   "target": "INF3202",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2102",
+   "target": "INF3203",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2103",
+   "target": "INF3102",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2103",
+   "target": "INF3105",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2103",
+   "target": "INF4102",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN3101",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN3102",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN3103",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN3104",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN3105",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN3202",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN4105",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB2104",
+   "target": "AIN4204",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2104",
+   "target": "CSC4103",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB2105",
+   "target": "CSC3102",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2105",
+   "target": "CSC3103",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2105",
+   "target": "CSC3201",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2105",
+   "target": "CSC4105",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB2105",
+   "target": "CSC4204",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2105",
+   "target": "INF4105",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSB2201",
+   "target": "AIN4201",
+   "kind": "documented",
+   "page": "p.26",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2203",
+   "target": "CSC3105",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Requirement table only; the course description gives no prerequisite; study plan agrees"
+  },
+  {
+   "source": "CSB2204",
+   "target": "CSC3104",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2204",
+   "target": "CSC4201",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2205",
+   "target": "DSC3101",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2205",
+   "target": "DSC3105",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2205",
+   "target": "DSC3201",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSB2205",
+   "target": "DSC4104",
+   "kind": "documented",
+   "page": "p.59",
+   "status": "Course description only; the requirement table gives no prerequisite"
+  },
+  {
+   "source": "CSB2205",
+   "target": "DSC4105",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Course description only; the requirement table gives no prerequisite"
+  },
+  {
+   "source": "CSB2205",
+   "target": "DSC4201",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSC3103",
+   "target": "CSC3205",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Requirement table only; the course description gives no prerequisite; study plan agrees"
+  },
+  {
+   "source": "CSC3201",
+   "target": "CSC4101",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSC3201",
+   "target": "CSC4202",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSC3201",
+   "target": "INF4103",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "CSC3201",
+   "target": "INF4201",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSC3201",
+   "target": "INF4202",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "CSC4105",
+   "target": "CSC4206",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "DSC3101",
+   "target": "DSC4103",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "DSC3101",
+   "target": "DSC4202",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "DSC3105",
+   "target": "DSC3205",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Course description only; the requirement table gives DSC3103; study plan agrees"
+  },
+  {
+   "source": "DSC3201",
+   "target": "DSC4101",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "DSC4105",
+   "target": "DSC4205",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Course description only; the requirement table gives DSC4120; study plan agrees"
+  },
+  {
+   "source": "GNR1202",
+   "target": "CSB2103",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Requirement table only; the course description gives GNR1110; study plan agrees"
+  },
+  {
+   "source": "GNR1202",
+   "target": "GNR2201",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "INF3102",
+   "target": "INF4101",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Course description only; the requirement table gives INF2102"
+  },
+  {
+   "source": "INF3105",
+   "target": "INF3205",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "INF4105",
+   "target": "INF4205",
+   "kind": "documented",
+   "page": "p.25",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "MTH1101",
+   "target": "MTH1201",
+   "kind": "documented",
+   "page": "p.22",
+   "status": "Description and requirement table agree"
+  },
+  {
+   "source": "MTH1102",
+   "target": "DSC4102",
+   "kind": "documented",
+   "page": "p.27",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "MTH1201",
+   "target": "CSC3101",
+   "kind": "documented",
+   "page": "p.24",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "MTH1201",
+   "target": "CSC4104",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  },
+  {
+   "source": "MTH1201",
+   "target": "CSC4205",
+   "kind": "documented",
+   "page": "p.23",
+   "status": "Description and requirement table agree; study plan agrees"
+  }
+ ],
+ "dangling_prerequisite_codes": [
+  "CSB2107",
+  "CSC2101",
+  "CSC2105",
+  "CSC2106",
+  "CSC2113",
+  "DSC3103",
+  "DSC4120",
+  "GNR1110",
+  "INF2102",
+  "MTH1108",
+  "MTH1210"
+ ],
+ "cycles": [],
+ "rules_not_edges": [
+  {
+   "course": "AIN3206",
+   "text": "Passing at least 68 credit hours",
+   "page": "p.26, p.57"
+  },
+  {
+   "course": "CSC3206",
+   "text": "Passing at least 68 credit hours",
+   "page": "p.24, p.49"
+  },
+  {
+   "course": "DSC3206",
+   "text": "Passing at least 68 credit hours",
+   "page": "p.27, p.60"
+  },
+  {
+   "course": "INF3206",
+   "text": "Passing at least 68 credit hours",
+   "page": "p.25, p.52"
+  }
+ ]
+}

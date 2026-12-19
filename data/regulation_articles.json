@@ -1,0 +1,119 @@
+[
+ {
+  "id": "reg:art7c",
+  "article": "7(c)",
+  "page": 8,
+  "title_en": "A student in academic difficulty is put under observation for one semester",
+  "text_ar": "ج. وضع الطالب المتعثر دراسياً تحت الملاحظة لمدة فصل دراسي واحد، مع خفض العبء الدراسي له إلى الحد الأدنى، وذلك بعد موافقة مجلس الكلية بناءً على توصية لجنة شئون التعليم والطلاب.",
+  "text_en": "c. A student in academic difficulty is placed under observation for one semester, with his credit load reduced to the minimum, after the faculty council approves on the recommendation of the student affairs committee.",
+  "tags": "probation observation academic difficulty minimum load advising"
+ },
+ {
+  "id": "reg:art8",
+  "article": "8",
+  "page": 8,
+  "title_en": "Credit load: minimum and maximum hours per semester",
+  "text_ar": "المادة (8): العبء الدراسي. 1. بالنسبة للفصول النظامية (خريف وربيع): الحد الأدنى للساعات المعتمدة المسجلة للطالب هي (9) ساعات، ويجوز التجاوز عن الحد الأدنى إذا كان عدد الساعات المتبقية لتخرج الطالب المطروحة أقل من (9). الحد الأقصى للساعات المسجلة للطالب هي: (18) ساعة معتمدة للطلاب المستجدين (من غير المحولين من كليات مناظرة) في الفصل الدراسي الأول لالتحاقهم بالكلية. (21) ساعة معتمدة للطلاب الحاصلين على متوسط نقاط التقدير التراكمي في بداية الفصل الدراسي أعلى من أو يساوي 3.00 وكذلك في حالة إمكانية تخرج الطالب في ذات الفصل. (18) ساعة معتمدة للطلاب الحاصلين على متوسط نقاط التقدير التراكمي في بداية الفصل الدراسي أعلى من أو يساوي 2.00 وأقل من 3.00. (15) ساعة معتمدة للطلاب الحاصلين على متوسط نقاط التقدير التراكمي في بداية الفصل الدراسي أعلى من أو يساوي 1.00 وأقل من 2.00. (12) ساعة معتمدة للطلاب الحاصلين على متوسط نقاط التقدير التراكمي في بداية الفصل الدراسي أقل من 1.00. بالإضافة للساعات المذكورة أعلاه، يسمح للطلاب الراغبين في تسجيل مقرر واحد إضافي حاصلين به سابقاً على تقدير غير مكتمل. 2. بالنسبة للفصل الصيفي: الفصل الدراسي الصيفي اختياري للطالب، والحد الأقصى للساعات المسجلة للطلاب هو 9 ساعات معتمدة.",
+  "text_en": "Article 8: Credit load. 1. For the regular semesters (autumn and spring): the minimum registered credit hours are 9; the minimum may be exceeded downwards only when the hours left to graduate are fewer than 9. The maximum registered hours are: 18 credit hours for new students (not transferred from a comparable faculty) in the first semester of enrolment; 21 credit hours for students whose CGPA at the start of the semester is 3.00 or above, and also when the student can graduate in that same semester; 18 credit hours for CGPA 2.00 or above and below 3.00; 15 credit hours for CGPA 1.00 or above and below 2.00; 12 credit hours for CGPA below 1.00. In addition to the hours above, a student may register one extra course in which he previously had an incomplete grade. 2. For the summer semester: it is optional for the student and the maximum registered hours are 9 credit hours.",
+  "tags": "credit load hours semester maximum minimum CGPA 18 21 15 12 9 summer overload"
+ },
+ {
+  "id": "reg:art9",
+  "article": "9",
+  "page": 8,
+  "title_en": "Course registration rules: prerequisites must be passed first",
+  "text_ar": "المادة (9): قواعد تسجيل المقررات. 1. يتقدم الطالب قبل بدء كل فصل دراسي بتسجيل المقررات الدراسية وذلك بعد استشارة مرشده الأكاديمي واستيفاء شروط تسجيل كل مقرر. 2. يتم الانتهاء من تسجيل الطلاب للمقررات في الأسبوع السابق على بدء الدراسة. 3. يجوز للطالب الذي لم يتمكن من التسجيل لأسباب قهرية يقبلها مجلس الكلية أن يسجل تسجيلاً متأخراً خلال الفترة الإضافية للتسجيل وهي الأسبوع الثاني من بدء الدراسة بالفصل. 4. الحد الأدنى لعدد الطلاب للتسجيل في أي مقرر لا يقل عن 5 طلاب. 5. لا يجوز للطالب التسجيل في مقرر له متطلبات سابقة إلا بعد دراستها والنجاح فيها. 6. يحق للطالب إعادة التسجيل في أي مقرر رسب فيه من قبل، ويعيد المقرر دراسةً وامتحاناً.",
+  "text_en": "Article 9: Course registration rules. 1. Before each semester the student registers courses after consulting his academic adviser and after meeting each course's registration conditions. 2. Registration is completed in the week before study begins. 3. A student prevented from registering by force majeure accepted by the faculty council may register late during the extra registration period, the second week of the semester. 4. The minimum number of students for a course to be opened is 5. 5. A student may not register for a course that has prerequisites until he has studied and passed them. 6. A student may re-register for any course he failed, and repeats both study and examination.",
+  "tags": "prerequisite registration condition pass before register late registration minimum class size"
+ },
+ {
+  "id": "reg:art10",
+  "article": "10",
+  "page": 9,
+  "title_en": "Add, drop and withdrawal deadlines",
+  "text_ar": "المادة (10): تعديل تسجيل المقررات والانسحاب منها. 1. يجوز للطالب بعد موافقة مرشده الأكاديمي أن يعدل تسجيل المقررات، سواء بالإضافة Add أو الحذف Drop أو الاستبدال Replace، حتى نهاية الأسبوع الثاني من الفصل الدراسي وذلك بما لا يخل بالعبء الدراسي المنصوص عليه في المادة (8). 2. يحق للطالب بعد موافقة مرشده الأكاديمي أن ينسحب من دراسة أي مقرر حتى نهاية الأسبوع العاشر من بدء الدراسة. ويسجل هذا المقرر في السجل الأكاديمي للطالب بتقدير منسحب (W) بشرط ألا يكون الطالب قد تجاوز نسبة الغياب المسموح بها قبل الانسحاب.",
+  "text_en": "Article 10: Changing registration and withdrawal. 1. With his adviser's approval a student may change his registration, by adding, dropping or replacing, until the end of the second week of the semester, without breaking the credit load in Article 8. 2. With his adviser's approval a student may withdraw from any course until the end of the tenth week from the start of study; the course is recorded with the grade W, provided he had not already exceeded the permitted absence.",
+  "tags": "add drop withdraw deadline second week tenth week W grade"
+ },
+ {
+  "id": "reg:art11",
+  "article": "11",
+  "page": 9,
+  "title_en": "Attendance: 75 per cent of teaching hours to sit the final exam",
+  "text_ar": "المادة (11): المواظبة. 1. يجب ألا تقل نسبة حضور الطالب للمحاضرات النظرية والدروس التطبيقية والتمارين المعملية وفقاً للنظام الذي يقره مجلس الكلية عن 75% من مجموع ساعات تدريس أي مقرر. وفي حالة تجاوز هذه النسبة يكون لمجلس الكلية أن يقرر منع الطالب من دخول امتحان نهاية الفصل الدراسي، بعد اتخاذ إجراءات توجيه إنذارين متتاليين للطالب. 2. يعتبر الطالب راسباً في المقررات التي حرم من دخول امتحاناتها النهائية لتجاوزه نسبة الغياب، ويحصل على تقدير F. 3. وإذا كان غياب الطالب بعذر تقبله لجنة شئون التعليم والطلاب ويقره مجلس الكلية، فيعتبر غائباً بعذر مقبول ويسجل في سجله الأكاديمي تقدير منسحب (W) ولا يدخل في حساب متوسط نقاط التقدير التراكمي.",
+  "text_en": "Article 11: Attendance. 1. The student's attendance of lectures, tutorials and labs must not fall below 75 per cent of the total teaching hours of any course. If it does, the faculty council may bar him from the final exam, after two successive warnings. 2. A student is considered to have failed the courses he was barred from, with the grade F. 3. Absence with an excuse accepted by the student affairs committee and approved by the faculty council counts as excused, is recorded as W, and does not enter the CGPA.",
+  "tags": "attendance absence 75 per cent bar final exam F excused W"
+ },
+ {
+  "id": "reg:art12",
+  "article": "12",
+  "page": 10,
+  "title_en": "Student level by passed credit hours: Freshman, Sophomore, Junior, Senior",
+  "text_ar": "المادة (12): تعريف حالة الطالب (الترقي في المستويات الدراسية). 1. عند التحاق الطالب بالكلية يقيد الطالب المستجد في المستوى الأول، ينتقل الطالب من مستوى لآخر في بداية كل فصل دراسي وذلك بحسب الساعات التي اجتازها كما هو في الجدول التالي: المستوى الدراسي الأول Freshman: من صفر حتى أقل من 26 ساعة معتمدة. المستوى الدراسي الثاني Sophomore: من 26 حتى أقل من 62 ساعة معتمدة. المستوى الدراسي الثالث Junior: من 62 حتى أقل من 96 ساعة معتمدة. المستوى الدراسي الرابع Senior: من 96 حتى أقل من 136 ساعة معتمدة. 3. يعتبر الجدول السابق تعريفاً بموقع الطالب الدراسي حتى يمكن تنفيذ التدريب الميداني، وكذلك تطبيق اللائحة التنفيذية لقانون تنظيم الجامعات فيما يختص بفصل الطالب لتجاوز عدد مرات الرسوب المسموح بها.",
+  "text_en": "Article 12: Definition of student status (progression between levels). 1. A new student is registered in level 1 and moves from one level to the next at the start of each semester according to the hours he has passed, as in this table: level 1 Freshman, 0 to under 26 credit hours; level 2 Sophomore, 26 to under 62; level 3 Junior, 62 to under 96; level 4 Senior, 96 to under 136. 3. The table defines the student's academic position so that field training can be carried out, and so the executive regulations on dismissal for exceeding the permitted number of failures can be applied.",
+  "tags": "level freshman sophomore junior senior progression 26 62 96 136 passed hours"
+ },
+ {
+  "id": "reg:art13",
+  "article": "13",
+  "page": 10,
+  "title_en": "Field training and graduation project: entry conditions",
+  "text_ar": "المادة (13): التدريب الميداني ومشروع التخرج. 1. يكلف جميع الطلاب المقيدين بالكلية بأداء تدريباً ميدانياً يكون في الهيئات أو الشركات أو المصانع أو الجهات الأخرى ذات الصلة بالتخصص لتنمية المهارات اللازمة للعمل بالإضافة إلى إتاحة فرص عمل لهم بعد التخرج. ويتم تنظيم التدريب الميداني بما يعادل 5 ساعات لمدة ستة أسابيع. 2. مقرر التدريب الميداني لا يحسب ضمن الساعات المعتمدة وإنما هو مقرر بدون ساعات معتمدة وبالتالي لا يحسب ضمن متوسط نقاط التقدير التراكمي، وإنما هو من متطلبات التخرج. 3. يجوز أداء التدريب الميداني على فترات ويجوز أداءه في أي وقت بعد اجتياز 50% من عدد الساعات المعتمدة اللازمة للتخرج وهي 68 ساعة معتمدة. 7. يكلف الطلاب المقيدون في المستوى الرابع بإعداد مشروع تخرج بحثي أو ميداني بعد اجتياز متطلبات مشروع التخرج وبشرط اجتيازه 70% من عدد الساعات المعتمدة اللازمة للتخرج وهي 96 ساعة معتمدة على الأقل. 8. يكون تسجيل مشروع التخرج في الفصول الرئيسية (الخريف/الربيع). 9. لا تمنح شهادة التخرج إلا للطلاب الذين أتموا مقرري مشروع التخرج بنجاح.",
+  "text_en": "Article 13: Field training and graduation project. 1. Every registered student must carry out field training in bodies, companies, factories or other bodies related to the specialisation; it is organised as the equivalent of 5 hours over six weeks. 2. The field training course carries no credit hours, is not counted in the CGPA, and is one of the graduation requirements. 3. Field training may be done in stages and at any time after passing 50 per cent of the credit hours required for graduation, that is 68 credit hours. 7. Level 4 students prepare a research or field graduation project after meeting the project's requirements and provided they have passed 70 per cent of the credit hours required for graduation, at least 96 credit hours. 8. The graduation project is registered in the main semesters (autumn/spring). 9. The graduation certificate is issued only to students who completed both graduation project courses successfully.",
+  "tags": "field training 68 hours graduation project 96 hours level 4 six weeks 5 hours no credit"
+ },
+ {
+  "id": "reg:art16-1",
+  "article": "16(1)",
+  "page": 13,
+  "title_en": "Grade points, percentages and the pass line",
+  "text_ar": "1. يقيم أداء الطالب في المقررات الدراسية طبقا لنظام الساعات المعتمدة بأحد التقديرات المتكافئة التالية: A+ = 4.00 (96% فأكثر)، A = 3.70 (92% لأقل من 96%)، A− = 3.40 (88% لأقل من 92%)، B+ = 3.20 (84% لأقل من 88%)، B = 3.00 (80% لأقل من 84%)، B− = 2.80 (76% لأقل من 80%)، C+ = 2.60 (72% لأقل من 76%)، C = 2.40 (68% لأقل من 72%)، C− = 2.20 (64% لأقل من 68%)، D+ = 2.00 (60% لأقل من 64%)، D = 1.50 (55% لأقل من 60%)، D− = 1.00 (50% لأقل من 55%)، F = صفر (أقل من 50%). ويعد الطالب راسبا إذا حصل في مجموع درجات المقرر على أقل من 50% من النهاية العظمى. وتقديرات المقررات بدون ساعات معتمدة: P ناجح، F راسب، W منسحب، Abs غياب عن حضور الامتحان النهائي بدون عذر، I غير مكتمل، Con مستمر.",
+  "text_en": "1. A student's performance in a course is assessed on the credit-hour system with one of the equivalent grades: A+ = 4.00 (96 per cent and above), A = 3.70 (92 to under 96), A- = 3.40 (88 to under 92), B+ = 3.20 (84 to under 88), B = 3.00 (80 to under 84), B- = 2.80 (76 to under 80), C+ = 2.60 (72 to under 76), C = 2.40 (68 to under 72), C- = 2.20 (64 to under 68), D+ = 2.00 (60 to under 64), D = 1.50 (55 to under 60), D- = 1.00 (50 to under 55), F = zero (below 50). A student fails a course on less than 50 per cent of the total mark. Grades on courses taken without credit hours: P pass, F fail, W withdrawn, Abs absent from the final exam without an accepted excuse, I incomplete, Con continuing.",
+  "tags": "grade points تقدير النقاط percentage A+ A B+ C D F pass fail رسوب نجاح Abs W P credit hours gpa scale 4.00"
+ },
+ {
+  "id": "reg:art16-3",
+  "article": "16(3)",
+  "page": 14,
+  "title_en": "General classification (التقدير العام) by CGPA",
+  "text_ar": "3. يبين في شهادة تخرج الطالب درجاته التي حصل عليها رقما، معبرا عنها في صورة: مجموع تراكمي، نسبة مئوية (%)، متوسط نقاط التقدير التراكمي (CGPA)، حروف Letters، إلى جانب تقدير التخرج العام، ويتم حساب التقدير العام للطالب بناء على متوسط نقاط التقدير التراكمي المجمع طبقا للجدول التالي: ممتاز (3.50 فأكثر)، جيد جدا (3.00 لأقل من 3.50)، جيد (2.50 لأقل من 3.00)، مقبول (2.00 لأقل من 2.50)، ضعيف (1.00 لأقل من 2.00)، ضعيف جدا (أقل من 1.00).",
+  "text_en": "3. The student's transcript shows the marks obtained as a cumulative total, a percentage, the cumulative grade point average (CGPA) and letter grades, beside the general graduation classification. The general classification is computed from the cumulative CGPA by this table: Excellent (ممتاز) 3.50 and above; Very good (جيد جدا) 3.00 to under 3.50; Good (جيد) 2.50 to under 3.00; Pass (مقبول) 2.00 to under 2.50; Weak (ضعيف) 1.00 to under 2.00; Very weak (ضعيف جدا) below 1.00.",
+  "tags": "classification تقدير التقدير العام امتياز ممتاز جيد جدا جيد مقبول ضعيف cgpa general grade standing honours what is my classification"
+ },
+ {
+  "id": "reg:art16-5",
+  "article": "16(5)",
+  "page": 14,
+  "title_en": "Academic warning and probation: load capped at 12 credit hours",
+  "text_ar": "المادة (16) بند 5: إذا حصل الطالب في أي فصل دراسي - بخلاف الفصل الدراسي الأول له بالكلية - على متوسط نقاط التقدير التراكمي متدنٍ أقل من (2.00) ينذر ويوضع تحت الملاحظة الأكاديمية ولا يسمح له بالتسجيل إلا في الحد الأدنى للعبء الدراسي (12 ساعة معتمدة).",
+  "text_en": "Article 16 item 5: if in any semester, other than his first semester at the faculty, a student's CGPA falls below 2.00, he is warned and placed under academic probation, and he may register only at the minimum credit load, 12 credit hours.",
+  "tags": "warning probation CGPA below 2.00 12 credit hours academic observation"
+ },
+ {
+  "id": "reg:art17",
+  "article": "17",
+  "page": 16,
+  "title_en": "Graduation requirements for the bachelor degree",
+  "text_ar": "المادة (17): متطلبات التخرج. متطلبات الحصول على درجة البكالوريوس المنصوص عليها في مادة (4) هي: 1. أن يجتاز الطالب بنجاح عدد الساعات المعتمدة المنصوص عليها في اللائحة وهي 136 ساعة معتمدة (على الأقل) بمتوسط نقاط التقدير التراكمي لا يقل عن 2.00. 2. أن يجتاز الطالب بنجاح جميع المقررات بدون ساعات معتمدة المنصوص عليها في لائحة الكلية. 3. الحد الأدنى للتخرج (الحصول على درجة البكالوريوس) ثلاث سنوات دراسية، أي ستة فصول نظامية (خريف وربيع). 4. أداء التدريب الميداني بنجاح طبقاً لأحكام المادة (13). 5. اجتياز ما تنص عليها الجامعة كمستلزمات للتخرج.",
+  "text_en": "Article 17: Graduation requirements. The requirements for the bachelor degree under Article 4 are: 1. passing the credit hours stated in the regulation, 136 credit hours at least, with a CGPA of at least 2.00; 2. passing all the courses that carry no credit hours; 3. a minimum of three academic years, that is six regular semesters (autumn and spring); 4. successful field training under Article 13; 5. passing whatever the university requires as graduation prerequisites.",
+  "tags": "graduation requirements 136 credit hours CGPA 2.00 six semesters three years field training"
+ },
+ {
+  "id": "reg:art20",
+  "article": "20",
+  "page": 18,
+  "title_en": "Course code system: level and semester are encoded in the code",
+  "text_ar": "المادة (20): النظام الكودي للمقررات الدراسية. 1. يتكون كود أي مقرر من الرمز الكودي لنطاق المعرفة مكون من ثلاثة أحرف، يلي ذلك عدد مكون من أربعة أرقام تفصيلها كالآتي: يشير رقم الآلاف إلى المستوى الدراسي الذي يقدم فيه المقرر (من 1000 إلى 4000). يشير رقم المئات إلى الفصل الدراسي الذي يطرح فيه المقرر (100 = فصل دراسي أول، 200 = فصل دراسي ثان). تشير أرقام الآحاد والعشرات إلى رقم المقرر في الخطة الدراسية للقسم (من 01 إلى 99).",
+  "text_en": "Article 20: Course code system. 1. A course code is a three-letter knowledge-area code followed by four digits: the thousands digit gives the study level at which the course is offered (1000 to 4000); the hundreds digit gives the semester in which it is offered (100 = first semester, 200 = second semester); the tens and units give the course's number in the department plan (01 to 99).",
+  "tags": "course code system level digit semester digit 1000 4000 100 200"
+ },
+ {
+  "id": "reg:art21",
+  "article": "21",
+  "page": 18,
+  "title_en": "Dismissal from the faculty and the final chance",
+  "text_ar": "المادة (21): الفصل من الكلية. 1. يفصل الطالب الحاصل على إنذار أكاديمي في أربع فصول دراسية نظامية متتالية، أو ستة فصول دراسية نظامية متفرقة (مع إمكانية أن يكون بعضها متتالياً). 2. يفصل الطالب من الكلية إذا تجاوز المدة القصوى للدراسة بالكلية وذلك بعد حذف فصول إيقاف القيد. 3. الطالب المعرض للفصل من الدراسة لأي سبب من الأسباب المذكورة أعلاه، يمكن إتاحة فرصة إضافية ونهائية له للتسجيل في فصلين دراسيين نظاميين متتاليين بالإضافة لفصل صيفي، وذلك لتحقيق شروط التخرج بشرط أن يكون قد اجتاز ما لا يقل عن 80% من أجمالي عدد الساعات اللازمة للتخرج وذلك بعد موافقة مجلس الكلية والجامعة.",
+  "text_en": "Article 21: Dismissal from the faculty. 1. A student is dismissed after academic warnings in four consecutive regular semesters, or six separate regular semesters (some of which may be consecutive). 2. A student is dismissed if he exceeds the maximum period of study, after removing semesters of suspension. 3. A student exposed to dismissal for any of the reasons above may be given an additional and final chance to register for two consecutive regular semesters plus a summer semester in order to meet the graduation conditions, provided he has passed at least 80 per cent of the total credit hours required for graduation, with the approval of the faculty and university councils.",
+  "tags": "dismissal four consecutive warnings six separate semesters final chance 80 per cent remaining"
+ }
+]

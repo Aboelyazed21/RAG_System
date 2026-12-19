@@ -1,0 +1,8 @@
+**/__pycache__
+**/*.pyc
+web/.venv
+app
+eval
+tests
+docs
+*.zip

@@ -1,0 +1,105 @@
+Code,Course title (English),Course title (Arabic),Theory h,Practical h,Credit h,Requirement type,Programme(s),Level,Semester,Source page(s),Note
+AIN3101,Fundamentals of Computer Vision,أساسيات الرؤية بالحاسب,2,2,3,Major requirement (AI) - compulsory,AI; CS; DS; IT,Level 3,Semester 1,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.53",Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as elective for DS (p.27)
+AIN3102,Machine Learning (1),تعلم الآلة (1),2,2,3,Major requirement (AI) - compulsory,AI; CS; DS; IT,Level 3,Semester 1,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.53",Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as compulsory for DS (p.27); also listed as elective for DS (p.27)
+AIN3103,Nanotechnology and Artificial Intelligence,تقنيات النانو و الذكاء الاصطناعي,2,2,3,Major requirement (AI) - elective,AI,Level 3,Semester 1,"p.26, p.34, p.53",Hours are printed in one merged cell that also covers the rows above and below it (p.26).
+AIN3104,Fundamentals of Robotics,أساسيات الروبوت,2,2,3,Major requirement (AI) - compulsory,AI; CS; DS; IT,Level 3,Semester 1,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.53",Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as elective for DS (p.27)
+AIN3201,Computer Vision and Pattern Recognition,الرؤية بالحاسب والتعرف على الأشياء,2,2,3,Major requirement (AI) - compulsory,AI,Level 3,Semester 2,"p.26, p.34, p.54",
+AIN3202,Neural Networks,الشبكات العصبية,2,2,3,Major requirement (AI) - compulsory,AI; CS; DS; IT,Level 3,Semester 2,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.54",Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as compulsory for AI (p.26); also listed as compulsory for DS (p.27)
+AIN3203,Fundamentals of Deep Learning for Computer Vision,أساسيات التعلم العميق للرؤية بالحاسب,2,2,3,Major requirement (AI) - compulsory,AI,Level 3,Semester 2,"p.26, p.34, p.54",
+AIN4101,Machine Learning (2),تعلم الآلة (2),2,2,3,Major requirement (AI) - compulsory,AI,Level 4,Semester 1,"p.26, p.35, p.54",
+AIN4102,Fundamental of Cognitive Interaction with Robots,أساسيات التعامل الإدراكي مع الروبوت,2,2,3,Major requirement (AI) - compulsory,AI,Level 4,Semester 1,"p.26, p.35, p.55",
+AIN4103,Deep Learning for Self-Driving Cars,التعلم العميق للسيارات ذاتية القيادة,2,2,3,Major requirement (AI) - compulsory,AI,Level 4,Semester 1,"p.26, p.35, p.55",
+AIN4201,Human Computer Interaction,التفاعل بين الإنسان و الآلة,2,2,3,Major requirement (AI) - compulsory,AI,Level 4,Semester 2,"p.26, p.35, p.55",
+AIN4202,Fundamentals of Artificial Intelligence in Smart Cities,مفاهيم الذكاء الاصطناعي في المدن الذكية,2,2,3,Major requirement (AI) - compulsory,AI; DS,Level 4,Semester 2,"p.26, p.27, p.35, p.37, p.55",
+AIN4203,Quantum Computing,حاسبات الكوانتم,2,2,3,Major requirement (AI) - compulsory,AI,Level 4,Semester 2,"p.26, p.35, p.56",
+CSC3101,Graph Theory,نظرية الرسم البياني,2,2,3,Major requirement (CS) - compulsory,AI; CS; IT,Level 3,Semester 1,"p.24, p.25, p.26, p.30, p.32, p.34, p.45",
+CSC3102,Software Security,أمن البرمجيات,2,2,3,Major requirement (CS) - compulsory,AI; CS; DS; IT,Level 3,Semester 1,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.45",Also listed as compulsory for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)
+CSC3103,Software Testing,نظم اختبار جودة البرمجيات,2,2,3,Major requirement (CS) - compulsory,AI; CS,Level 3,Semester 1,"p.24, p.26, p.30, p.34, p.46",Also listed as compulsory for CS (p.24); also listed as elective for AI (p.26)
+CSC3104,Systems Analysis and Design,تحليل و تصميم نظم المعلومات,2,2,3,Major requirement (CS) - compulsory,CS,Level 3,Semester 1,"p.24, p.30, p.46",
+CSC3201,Multimedia System,نظم الوسائط المتعددة,2,2,3,Major requirement (CS) - compulsory,AI; CS; IT,Level 3,Semester 2,"p.24, p.25, p.26, p.30, p.32, p.34, p.46",
+CSC3202,Bioinformatics,المعلوماتية الحيوية,2,2,3,Major requirement (CS) - compulsory,CS; DS; IT,Level 3,Semester 2,"p.24, p.25, p.27, p.30, p.36, p.46",Also listed as compulsory for CS (p.24); also listed as elective for IT (p.25); also listed as elective for DS (p.27)
+CSC4101,Image Processing,معالجة الصور,2,2,3,Major requirement (CS) - compulsory,CS; IT,Level 4,Semester 1,"p.24, p.25, p.31, p.33, p.47",
+CSC4103,Intelligent Systems,النظم الذكية,2,2,3,Major requirement (CS) - compulsory,CS,Level 4,Semester 1,"p.24, p.31, p.47",
+CSC4201,distributed and Object Databases,نظم قواعد البيانات الموزعة الشيئية,2,2,3,Major requirement (CS) - compulsory,CS,Level 4,Semester 2,"p.24, p.31, p.47",
+CSC4202,Virtual Reality,الواقع الافتراضي,2,2,3,Major requirement (CS) - compulsory,CS; IT,Level 4,Semester 2,"p.24, p.25, p.31, p.33, p.47",
+CSC4203,Parallel Processing,المعالجة المتوازية,2,2,3,Major requirement (CS) - compulsory,CS,L3 S1; L4 S2,multiple,"p.24, p.31, p.36, p.48",
+DSC3101,Information Retrieval and Web Search,البحث و استرجاع المعلومات,2,2,3,Major requirement (DS) - compulsory,DS,Level 3,Semester 1,"p.27, p.36, p.57",
+DSC3102,Data Engineering,هندسة البيانات,2,2,3,Major requirement (DS) - compulsory,DS,Level 3,Semester 1,"p.27, p.36, p.57",
+DSC3201,Big Data Analysis,تحليل البيانات الكبيرة,2,2,3,Major requirement (DS) - compulsory,AI; CS; DS; IT,Level 3,Semester 2,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.57",Also listed as elective for CS (p.24); also listed as elective for IT (p.25); also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)
+DSC3202,Advanced Programming for Data Science,البرمجة المتقدمة لعلوم البيانات,2,2,3,Major requirement (DS) - compulsory,AI; DS,Level 3,Semester 2,"p.26, p.27, p.34, p.36, p.58",Also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)
+DSC4101,Data Mining Techniques,تقنيات تنقيب البيانات,2,2,3,Major requirement (DS) - compulsory,DS,Level 4,Semester 1,"p.27, p.37, p.58",
+DSC4102,Simulation and Modeling,النمذجة و المحاكاة,2,2,3,Major requirement (DS) - compulsory,DS,Level 4,Semester 1,"p.27, p.37, p.58",
+DSC4103,Block Chain Technologies,تقنيات سلاسل الكتل,2,2,3,Major requirement (DS) - compulsory,DS,Level 4,Semester 1,"p.27, p.37, p.58",
+DSC4201,Advanced Deep Learning,التعلم العميق المتقدم,2,2,3,Major requirement (DS) - compulsory,DS,Level 4,Semester 2,"p.27, p.37, p.59",
+DSC4202,Spatial Data Mining,تنقيب البيانات المكانية,2,2,3,Major requirement (DS) - compulsory,DS,Level 4,Semester 2,"p.27, p.37, p.59",
+INF3101,Visual Programming,البرمجة المرئية,2,2,3,Major requirement (IT) - compulsory,IT,Level 3,Semester 1,"p.25, p.32, p.36, p.49",
+INF3102,Network Programming,برمجة شبكات الحاسب,2,2,3,Major requirement (IT) - compulsory,IT,Level 3,Semester 1,"p.25, p.32, p.49",
+INF3201,Cloud Computing,الحوسبة السحابية,2,2,3,Major requirement (IT) - compulsory,AI; CS; DS; IT,Level 3,Semester 2,"p.24, p.25, p.26, p.27, p.30, p.32, p.34, p.36, p.50",Also listed as elective for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for AI (p.26); also listed as compulsory for DS (p.27)
+INF3202,Embedded Systems,النظم المدمجة,2,2,3,Major requirement (CS) - compulsory,CS; DS; IT,Level 3,Semester 2,"p.24, p.25, p.27, p.32, p.36, p.50",Also listed as compulsory for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for DS (p.27)
+INF3203,Real Time Systems,نظم الوقت الحقيقي,2,2,3,Major requirement (CS) - compulsory,CS; DS; IT,Level 3,Semester 2,"p.24, p.25, p.27, p.36, p.50",Also listed as compulsory for CS (p.24); also listed as compulsory for IT (p.25); also listed as elective for DS (p.27)
+INF4101,Wireless and Mobile Networks,الشبكات اللاسلكية و المحمول,2,2,3,Major requirement (IT) - compulsory,IT,Level 4,Semester 1,"p.25, p.33, p.50",
+INF4102,Internet of Things,أنترنت الأشياء,2,2,3,Major requirement (CS) - compulsory,AI; CS; DS; IT,Level 4,Semester 1,"p.24, p.25, p.26, p.27, p.31, p.33, p.35, p.37, p.51",
+INF4103,Computer Animation,تصميم الرسوم المتحركة,2,2,3,Major requirement (CS) - compulsory,CS; IT,Level 4,Semester 1,"p.24, p.25, p.31, p.33, p.51",
+INF4201,Mobile Application Development,تطوير تطبيقات الموبايل,2,2,3,Major requirement (IT) - compulsory,IT,Level 4,Semester 2,"p.25, p.33, p.51",
+INF4202,Multimedia Processing,معالجة الوسائط المتعددة,2,2,3,Major requirement (IT) - compulsory,IT,Level 4,Semester 2,"p.25, p.33, p.51",
+AIN3105,Robot Construction Lab (1),معمل تصميم وبناء الروبوت (1),-,4,2,Major requirement - lab/project (AI),AI,Level 3,Semester 1,"p.26, p.34, p.56",
+AIN3205,Robot Construction Lab (2),معمل تصميم وبناء الروبوت (2),-,4,2,Major requirement - lab/project (AI),AI,Level 3,Semester 2,"p.26, p.34, p.56",
+AIN3206,Field Training,تدريب ميداني,-,-,-,Major requirement - lab/project (AI),AI,Level 4,summer,"p.26, p.57","Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours."
+AIN4105,Graduation Project (1),مشروع التخرج (1),1,3,3,Major requirement - lab/project (AI),AI,Level 4,Semester 1,"p.26, p.35, p.56",The AI table prints 3 theory / 3 practical / 1 credit (p.26); the CS and IT graduation projects print 1 / 4 / 3.
+AIN4204,Selected Topics in Artificial Intelligence,مقرر اختياري في التقنيات الحديثة للذكاء الاصطناعي,2,2,3,Major requirement - lab/project (AI),AI,Level 4,Semester 2,"p.26, p.35, p.56",
+AIN4205,Graduation Project (2),مشروع التخرج (2),1,3,3,Major requirement - lab/project (AI),AI,Level 4,Semester 2,"p.26, p.35, p.56",The AI table prints 3 theory / 3 practical / 1 credit (p.26); the CS and IT graduation projects print 1 / 4 / 3.
+CSC3105,Internet Application Programming Lab,معمل برمجة تطبيقات الانترنت,-,4,2,Major requirement - lab/project (CS),CS,Level 3,Semester 1,"p.24, p.30, p.49",
+CSC3205,Software testing Tools Lab,معمل اختبار جودة البرمجيات,-,4,2,Major requirement - lab/project (CS),CS,Level 3,Semester 2,"p.24, p.30, p.49",
+CSC3206,Field Training,تدريب ميداني,-,-,-,Major requirement - lab/project (CS),CS,Level 4,summer,"p.24, p.49","Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours."
+CSC4105,Graduation Project (1),مشروع التخرج (1),1,4,3,Major requirement - lab/project (CS),CS,Level 4,Semester 1,"p.24, p.31, p.48",
+CSC4204,Selected Topics in Computer Science,مقرر اختياري في التقنيات الحديثة لعلوم الحاسب,2,2,3,Major requirement - lab/project (CS),CS,Level 4,Semester 2,"p.24, p.31, p.48",
+CSC4206,Graduation Project (2),مشروع التخرج (2),1,4,3,Major requirement - lab/project (CS),CS,Level 4,Semester 2,"p.24, p.31, p.48",
+DSC3105,Data Analysis Lab (1),معمل تحليل البيانات (1),1,3,2,Major requirement - lab/project (DS),DS,Level 3,Semester 1,"p.27, p.36, p.59",
+DSC3205,Data Analysis Lab (2),معمل تحليل البيانات (2),1,3,2,Major requirement - lab/project (DS),DS,Level 3,Semester 2,"p.27, p.36, p.60","The DS study plan prints this course in the field-training row (p.37), while the requirement table lists DSC3206 as field training (p.27)."
+DSC3206,Field Training,تدريب ميداني,-,-,4,Major requirement - lab/project (DS),DS,Level 4,summer,"p.27, p.60","Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours."
+DSC4105,Graduation Project (1),مشروع التخرج (1),1,4,3,Major requirement - lab/project (DS),DS,Level 4,Semester 1,"p.27, p.37, p.59",
+DSC4205,Graduation Project (2),مشروع التخرج (2),1,4,3,Major requirement - lab/project (DS),DS,Level 4,Semester 2,"p.27, p.37, p.59",
+INF3105,Networking Fundamentals Lab,معمل شبكات (1),-,4,2,Major requirement - lab/project (IT),IT,Level 3,Semester 1,"p.25, p.32, p.52",
+INF3205,Network Routing and Switching Lab,معمل شبكات (2),-,4,2,Major requirement - lab/project (IT),IT,Level 3,Semester 2,"p.25, p.32, p.52",
+INF3206,Field Training,تدريب ميداني,-,-,-,Major requirement - lab/project (IT),IT,Level 4,summer,"p.25, p.52","Field training: 6 weeks, not counted in the 136 credit hours and not in the CGPA (Article 13, p.10); entry requirement is passing 68 credit hours."
+INF4105,Graduation Project (1),مشروع التخرج (1),1,4,3,Major requirement - lab/project (IT),IT,Level 4,Semester 1,"p.25, p.33, p.52",
+INF4204,Selected Topics in Information Technology,مقرر اختياري في التقنيات الحديثة في تكنولوجيا المعلومات,2,2,3,Major requirement - lab/project (IT),IT,Level 4,Semester 2,"p.25, p.33, p.52",
+INF4205,Graduation Project (2),مشروع التخرج (2),1,4,3,Major requirement - lab/project (IT),IT,Level 4,Semester 2,"p.25, p.33, p.52",
+CSB1101,Fundamentals of Computers,أساسيات الحاسب الآلي,2,2,3,College requirement - compulsory,All programmes,Level 1,Semester 1,"p.22, p.28, p.42",
+CSB1201,Structured Programming,برمجة هيكلية,2,2,3,College requirement - compulsory,All programmes,Level 1,Semester 2,"p.23, p.28, p.42",
+CSB1202,Logic Design,تصميم منطقي,2,2,3,College requirement - compulsory,All programmes,Level 1,Semester 2,"p.23, p.28, p.42",
+CSB2101,Object Oriented Programming,برمجة شيئية,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 1,"p.23, p.29, p.42",
+CSB2102,Computer Architecture,عمارة الحاسب,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 1,"p.23, p.29, p.43",
+CSB2103,Fundamentals of Computer Networks,أساسيات شبكات الحاسب,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 1,"p.23, p.29, p.43",
+CSB2104,Fundamentals of Artificial Intelligence,أساسيات الذكاء الاصطناعي,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 1,"p.23, p.29, p.43",
+CSB2105,Fundamentals of Software Engineering,أساسيات هندسة البرمجيات,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 1,"p.23, p.29, p.43",
+CSB2201,Data Structures and Algorithms,هياكل البيانات والخوارزميات,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 2,"p.23, p.29, p.44",
+CSB2202,Operating Systems,نظم التشغيل,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 2,"p.23, p.29, p.44",
+CSB2203,Web Programming,برمجة الويب,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 2,"p.23, p.29, p.44",
+CSB2204,Database Systems,نظم قواعد البيانات,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 2,"p.23, p.29, p.44",
+CSB2205,Fundamentals of Data Science,أساسيات علوم البيانات,2,2,3,College requirement - compulsory,All programmes,Level 2,Semester 2,"p.23, p.29, p.44",
+CSB2206,File Organization,تنظيم ملفات,2,2,3,College requirement - elective,All programmes,Level 2,Semester 2,"p.23, p.29, p.45",
+CSB2207,Computer Graphics,الرسم بالحاسب,2,2,3,College requirement - elective,All programmes,Level 2,Semester 2,"p.23, p.29, p.45",Hours are printed in one merged cell that also covers the rows above and below it (p.23).
+CSC4104,Numerical Methods,طرق عددية,2,-,2,College requirement - compulsory,All programmes,Level 4,Semester 1,"p.23, p.31, p.33, p.35, p.37, p.47",
+CSC4205,Operations Research,بحوث العمليات,2,-,2,College requirement - compulsory,All programmes,Level 4,Semester 2,"p.23, p.31, p.33, p.35, p.37, p.48",
+GNR1101,English Language,لغة انجليزية,3,-,3,College requirement - compulsory,All programmes,Level 1,Semester 1,"p.22, p.28, p.40",
+GNR1201,Physics,فيزياء,3,-,3,College requirement - compulsory,All programmes,Level 1,Semester 2,"p.22, p.28, p.41",
+GNR1202,Electronics (1),إلكترونيات (1),2,2,3,College requirement - compulsory,All programmes,Level 1,Semester 2,"p.22, p.28, p.41",
+GNR2101,Fundamentals of Management,مبادئ الإدارة,3,-,3,College requirement - elective,All programmes,Level 2,Semester 1,"p.23, p.29, p.40",
+GNR2102,Communication Skills,مهارات الاتصال,3,-,3,College requirement - elective,All programmes,Level 2,Semester 1,"p.23, p.29, p.40",Hours are printed in one merged cell that also covers the rows above and below it (p.23).
+GNR2103,Project Management,إدارة مشروعات,3,-,3,College requirement - elective,All programmes,Level 2,Semester 1,"p.23, p.29, p.41",Hours are printed in one merged cell that also covers the rows above and below it (p.23).
+GNR2201,Electronic (2),إلكترونيات (2),2,2,3,College requirement - elective,All programmes,Level 2,Semester 2,"p.23, p.29, p.45",Hours are printed in one merged cell that also covers the rows above and below it (p.23).
+MTH1101,Pure Mathematics,رياضيات بحتة,3,-,3,College requirement - compulsory,All programmes,Level 1,Semester 1,"p.22, p.28, p.41",
+MTH1102,Probability and Statistics,إحصاء و احتمالات,2,2,3,College requirement - compulsory,All programmes,Level 1,Semester 1,"p.22, p.28, p.42",
+MTH1201,Discrete Mathematics,رياضيات منفصلة,3,-,3,College requirement - compulsory,All programmes,Level 1,Semester 1,"p.22, p.41",The Level 1 study plan lists MTH1210 Discrete Mathematics with prerequisite MTH1101 (p.28); the requirement table lists MTH1201 (p.22).
+UNI1101,Contemporary Issues,قضايا معاصرة,1,-,1,University requirement - compulsory,All programmes,Level 1,Semester 1,"p.22, p.28, p.38",
+UNI1103,Problem-Solving and Decision-Making Skills,مهارات حل المشكلات واتخاذ القرار,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.38",
+UNI1105,Fundamentals of Psychology,علم النفس,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.39",
+UNI1106,Arabic Literature,الأدب العربي,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.39",
+UNI1107,Industrial and Environmental Safety,السلامة الصناعية والبيئة,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.39",
+UNI1202,Scientific Thinking and Report Writing,مهارات التفكير العلمي وإعداد التقارير,1,-,1,University requirement - compulsory,All programmes,Level 1,Semester 2,"p.22, p.28, p.38",
+UNI1204,Information Technology,تكنولوجيا المعلومات,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.38",
+UNI1208,Egyptian History,التاريخ المصري,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.39",
+UNI1209,Artistic Taste,التذوق الفني,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.39",
+UNI1210,Tasting Music,التذوق الموسيقي,1,-,1,University requirement - elective,All programmes,Level 1,elective slot,"p.22, p.40",
+DSC4104,Selected Topics in Data Science,مقرر اختياري في التقنيات الحديثة لعلوم البيانات,,,,Major requirement (DS) - elective (not in the study plan),,Level 4,Semester 1,p.59,Hour values are not printed in this course's row of the requirement table; left blank rather than guessed. Described in the course-description section (p.59) but does not appear in any requirement table or study plan; listed here as a DS elective.
