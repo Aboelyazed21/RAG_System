@@ -599,12 +599,24 @@ class Agent:
 
         relevant = RELEVANT.get(intent, set())
         headline = HEADLINE.get(intent)
+        # A question that asks about a course's own structure ("what are the prerequisites of
+        # AIN4102", "what does CSB1101 unlock") is a question about the regulation, not about this
+        # student. R6 judges the student's record, so it may only decide the answer when he asked
+        # about his own case: a registration question, or one that names courses he passed or
+        # failed. Without this, a loaded record turns a request for the prerequisite list into a
+        # refusal he never asked for. The graph answer is the evidence for this question, and the
+        # registration analysis does not apply to it.
+        structure_only = (intent in ("prereq", "chain", "unlocks")
+                          and not (facts.registration_check or stated.passed or stated.failed))
+        if structure_only:
+            relevant = set(relevant) - {"R6"}
+            headline = set(headline or ()) - {"R6"}
         if intent == "classification":
             # A classification question asks about one CGPA. The load cap only joins in when the
             # question itself states a load; otherwise the record's load would answer a question
             # nobody asked, and could turn a classification into a "blocked".
             relevant = {"R13", "R1", "R2"} | ({"R3"} if "registered_hours" in stated.values else set())
-        if not relevant and not retrieval_mode:
+        if not relevant and not retrieval_mode and not structure_only:
             # A question with no named intent is read by the domain its numbers fall in: a stated
             # load is a load question, not every rule the demo record happens to fire.
             from .analysis import case_of
@@ -631,7 +643,8 @@ class Agent:
 
         sections = composer.compose(question, intent, facts, run, hits, self.graph,
                                     graph_answer=graph_answer, relevant=relevant, facts_used=items,
-                                    stated=stated, analyse=not retrieval_mode,
+                                    stated=stated,
+                                    analyse=not retrieval_mode and not structure_only,
                                     headline=headline)
         if ignored:
             sections["fact_lines"].append(

@@ -69,8 +69,8 @@ answer, so the system cannot talk its way past the regulation.
 | layer | file | what it holds |
 | --- | --- | --- |
 | knowledge | `csc4103/graph.py`, `data/course_graph.json` | 104 courses, 82 documented prerequisite edges, `chunk_id = course:CODE` on every node |
-| retrieval | `csc4103/retriever.py`, `csc4103/corpus.py` | 175 chunks: 104 course + 11 article + 60 page, BM25 with Arabic normalisation |
-| reasoning | `csc4103/rules.py` | 12 rules, each with article, page and a WHY trace |
+| retrieval | `csc4103/retriever.py`, `csc4103/corpus.py` | 177 chunks: 104 course + 13 article + 60 page, BM25 with Arabic normalisation |
+| reasoning | `csc4103/rules.py` | 15 rules, each with article, page and a WHY trace |
 | agent | `csc4103/agent.py` | parse, then rules, then retrieval, then compose; refuses instead of guessing |
 | explanation | `csc4103/explain.py`, `csc4103/phrasing.py` | template composer, plus the optional Gemini phrasing of the three prose slots; neither can change a verdict or a citation |
 | interface | `app/streamlit_app.py` | question box, answer, citations, rule trace |
@@ -320,7 +320,7 @@ course graph
   dangling codes: CSB2107, CSC2101, CSC2105, CSC2106, CSC2113, DSC3103, DSC4120, GNR1110, INF2102, MTH1108, MTH1210
 ```
 
-chunks indexed: 175 (courses 104, articles 11, pages 60)
+chunks indexed: 177 (courses 104, articles 13, pages 60)
 
 One real chain, from the graph only:
 
@@ -429,7 +429,7 @@ csc4103_rag/
 ├── docs/samples-before-after.md   the same five questions with the model off and on
 ├── docs/analysis-samples.md   five worked analyses, generated from the pipeline
 ├── docs/what-if-samples.md    four what-if samples, generated from the pipeline
-└── tests/test_all.py          65 checks: python tests/test_all.py
+└── tests/test_all.py          87 checks: python tests/test_all.py
 ```
 
 Rebuild the graph after editing the spreadsheet: `python -m csc4103 build`.

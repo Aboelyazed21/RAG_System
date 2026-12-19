@@ -34,7 +34,7 @@ eleven prerequisite codes that name no course.
 
 ## 2. Retrieval layer - `csc4103/retriever.py`, `csc4103/corpus.py`
 
-**What it does.** Cuts the sources into 175 chunks (104 course entries, 11 regulation articles, 60
+**What it does.** Cuts the sources into 177 chunks (104 course entries, 13 regulation articles, 60
 regulation pages), gives each chunk its page, and ranks them with BM25. A retrieved course chunk
 carries `chunk_id = course:CODE`, which is exactly the node id in the graph, so a chunk can be
 joined to its node without a lookup table.
@@ -42,7 +42,7 @@ joined to its node without a lookup table.
 **Why BM25 and not embeddings.** The brief says it must run offline with no API key. BM25 is forty
 lines of standard library, it is deterministic, and every score can be explained: term frequency,
 document length, inverse document frequency. An embedding model would add a 90 MB download and a
-black box to explain at the defence, for a corpus of 175 chunks.
+black box to explain at the defence, for a corpus of 177 chunks.
 
 **Why the Arabic normalisation.** The regulation is Arabic and the PDF text layer writes the same
 word three ways (أ إ ا, ة ه, ى ي). Without folding those and stripping the definite article, a

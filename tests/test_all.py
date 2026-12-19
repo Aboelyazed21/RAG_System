@@ -1002,6 +1002,45 @@ def test_general_mode_without_a_model_hands_over():
     assert Generalist(router).answer("anything", "ar") is None
 
 
+def test_a_question_about_a_courses_prerequisites_is_answered_not_refused():
+    """A question about a course's structure is about the regulation, not about this student.
+
+    The demo record has not passed AIN3102 or AIN3104, so the prerequisite rule fails on it. That
+    failure decides a registration question, and it must not decide a request for the list.
+    """
+    record = Facts(cgpa=2.40, credits_passed=85, registered_hours=18,
+                   passed={"CSB1101", "CSB2104"})
+    ans = AGENT.answer("What are the prerequisites of AIN4102?", record)
+    assert ans.verdict == "answer", ans.verdict
+    assert "AIN3102" in ans.text and "AIN3104" in ans.text
+    assert "p.26" in ans.text
+    # the same record, asked as a registration question, still blocks
+    blocked = AGENT.answer("Can I register for AIN4102?", record)
+    assert blocked.verdict == "blocked", blocked.verdict
+    # and a question that names a passed course is about the student's own case, so it blocks too
+    stated = AGENT.answer("Can I register for AIN4102 if I passed CSB1101?",
+                          Facts(passed={"CSB1101"}, target_course="AIN4102",
+                                registration_check=True))
+    assert stated.verdict == "blocked", stated.verdict
+
+
+def test_no_answer_prints_none_when_a_value_is_missing():
+    """A figure the engine does not have is left out of the sentence, never printed as None."""
+    cases = [
+        ("Can I register for AIN4102 if I passed CSB1101?",
+         Facts(passed={"CSB1101"}, target_course="AIN4102", registration_check=True)),
+        ("Can I register for AIN4102?", Facts(target_course="AIN4102", registration_check=True)),
+        ("What are the prerequisites of AIN4102?", Facts()),
+        ("What do I need to graduate?", Facts()),
+        ("How many hours can I register?", Facts()),
+        ("Can I sit the final exam with 60% attendance?", Facts(attendance=60)),
+    ]
+    for question, facts in cases:
+        for lang in ("en", "ar"):
+            ans = AGENT.answer(question, facts, lang=lang)
+            assert "None" not in ans.text, (question, lang, ans.text[:240])
+
+
 if __name__ == "__main__":
     failed = 0
     for name, fn in sorted(globals().items()):

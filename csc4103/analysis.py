@@ -1110,17 +1110,31 @@ def _lead(a: Analysis, facts, graph, by_id: dict) -> None:
                    if p["code"] not in set(facts.passed or set())]
         names = ", ".join(m["code"] for m in missing)
         names_ar = names
-        layers = n.get("plan_layers") or []
+        layers = n.get("plan_layers")
         opens = len([c for m in missing for _d, c in graph.unlocks(m["code"])])
         if missing:
-            en = (f"You cannot register {target} this semester: {names} is not passed "
-                  f"({ART_PREREQ}). Getting to {target} takes {_pl(len(layers), 'semester')} and "
-                  f"{n.get('plan_credits')} credit hours, and passing {names} opens "
-                  f"{_pl(opens, 'course')}.")
-            ar = (f"مش هتقدر تسجل {target} الفصل ده: {names_ar} لسه متعدّاش ({ART_PREREQ}). الوصول "
-                  f"لـ{target} بياخد {_ar_pl(len(layers), 'فصل واحد', 'فصلين', 'فصول')} "
-                  f"و{n.get('plan_credits')} ساعة معتمدة، وعدّي {names_ar} بيفتح "
-                  f"{_ar_pl(opens, 'مقرر واحد', 'مقررين', 'مقرر')}.")
+            # The length and the size of the plan come from the graph, not from the student's
+            # numbers, so they are computed here when the arithmetic block could not run for want
+            # of a passed-hours count. A figure that is still not known is left out of the
+            # sentence: a "None" must never reach the text.
+            plan = layers if layers is not None else registration_order(
+                graph, set(facts.passed or set()), target)
+            hours = n.get("plan_credits")
+            if hours is None:
+                hours = sum(_credits(graph, c) for layer in plan for c in layer)
+            if hours:
+                en = (f"You cannot register {target} this semester: {names} is not passed "
+                      f"({ART_PREREQ}). Getting to {target} takes {_pl(len(plan), 'semester')} and "
+                      f"{hours} credit hours, and passing {names} opens {_pl(opens, 'course')}.")
+                ar = (f"مش هتقدر تسجل {target} الفصل ده: {names_ar} لسه متعدّاش ({ART_PREREQ}). الوصول "
+                      f"لـ{target} بياخد {_ar_pl(len(plan), 'فصل واحد', 'فصلين', 'فصول')} "
+                      f"و{hours} ساعة معتمدة، وعدّي {names_ar} بيفتح "
+                      f"{_ar_pl(opens, 'مقرر واحد', 'مقررين', 'مقرر')}.")
+            else:
+                en = (f"You cannot register {target} this semester: {names} is not passed "
+                      f"({ART_PREREQ}), and passing {names} opens {_pl(opens, 'course')}.")
+                ar = (f"مش هتقدر تسجل {target} الفصل ده: {names_ar} لسه متعدّاش ({ART_PREREQ})، "
+                      f"وعدّي {names_ar} بيفتح {_ar_pl(opens, 'مقرر واحد', 'مقررين', 'مقرر')}.")
         else:
             en = (f"{target} is open on the prerequisites ({ART_PREREQ}); what is left to check is the "
                   f"semester around it: {n.get('load_cap') or '-'} hours of load and "
